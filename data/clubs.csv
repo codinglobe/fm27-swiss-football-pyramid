@@ -1,0 +1,2213 @@
+liga,stufe,verband,gruppe,id,verein,reserve,ansehen,name_quelle,parent_id
+2. Liga IFV Gruppe 1,2,IFV,IFV1,5727250,FC Kickers Luzern,,2600,ocr-cleaned,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,5727258,FC Küssnacht a/R III,,2150,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,69005059,FC Emmenbrücke IV,,2900,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98000340,FC Hergiswil,,2600,ocr-cleaned,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98008267,FC Baar III,,1750,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98008797,FC Eschenbach,,2500,manual,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98009944,SC Obergeissenstein,,2000,ocr-cleaned,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98009946,FC Brunnen III,,2750,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98009947,FC Perlen-Buchrain,,2700,ocr-cleaned,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98009948,FC Schattdorf,,2400,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98029157,FC Gunzwil III,,2100,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,98030912,FC Willisau,,2100,ocr-cleaned,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,2000778245,FC Stans,,1800,plan,
+2. Liga IFV Gruppe 1,2,IFV,IFV1,2000778246,FC Rothenburg III,,1800,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,5725070,FC Brugg,,1700,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,5727261,FC Muri,,2900,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,5727270,FC Schönenwerd-Niedergösgen,,2100,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98000197,SC Schöftland,,2650,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98000611,FC Wettingen,,2600,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98005368,FC Suhr,,2300,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98008321,FC Wohlen U23,,1520,manual,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98009920,FC Lenzburg,,2200,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,98010041,FC Mutschellen,,2400,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,2000778247,FC Niederlenz,,1800,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,2000778248,FC Villmergen,,1800,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,2000778249,FC Würenlingen,,1800,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,2000778250,FC Küttigen,,1800,plan,
+2. Liga AFV Gruppe 1,2,AFV,AFV1,2000778252,FC Erlinsbach,,1800,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,5725069,FC Breitenbach,,2250,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,5727267,FC Reinach,,2250,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,98005370,FC Pratteln,,2550,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,98005745,FC Amicitia Riehen,,2250,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,98009953,AS Timau Basel,,2250,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,98009957,FC Aesch,,2250,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,98010061,FC Bubendorf,,2600,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,2000289379,FC Möhlin-Riburg/ACLI,,2300,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,2000778251,FC Wallbach-Zeiningen,,1800,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,2000778262,FC Zwingen,,1800,plan,
+2. Liga FVNWS Gruppe 1,2,FVNWS,FVNWS1,2000778263,FC Gelterkinden,,1800,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,5725064,FC Subingen,,2250,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,5727266,FC Olten,,2050,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98005656,FC Härkingen,,2300,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98009960,FC Gerlafingen,,2150,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98009961,SC Fulenbach,,2250,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98010080,FC Niederbipp,,1500,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98010082,FC Hägendorf,,1500,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98010084,FC Lommiswil,,2100,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,98040200,FC Iliria Solothurn,,2050,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,2000778270,FC Kappel,,1800,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,2000778271,FC Klus-Balsthal,,1800,plan,
+2. Liga SOFV Gruppe 1,2,SOFV,SOFV1,2000778272,FC Riedholz,,1800,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,5727254,FC Ascona,,2700,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98005658,AC Sementina,,2250,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98006205,FC Solduno,,1650,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98008798,SC Balerna,,2250,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98009977,AS Castello,,2050,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98009978,Vedeggio Calcio,,2250,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98009979,FC Morbio,,2250,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98010086,AC Vallemaggia,,2000,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98010088,FC Cadenazzo,,2100,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98010090,FC Rapid Lugano,,1900,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,98010092,AS Novazzano,,2100,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,2000778275,FC Ceresio,,1800,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,2000778276,FC Melide,,1800,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,2000778277,FC Riviera,,1800,plan,
+2. Liga FTC Gruppe 1,2,FTC,FTC1,2000778278,US Semine,,1800,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,5725043,FC Châtel-Saint-Denis,,2800,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,5725049,FC La Tour/Le Pâquier,,2800,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98005654,FC Kerzers,,2250,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98005657,ES Belfaux,,2250,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98009987,FC Richemond FR,,1750,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98010093,FC Ursy,,2100,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98010095,FC Ueberstorf,,2500,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98010098,FC Villars-sur-Glâne,,1600,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98010099,FC Domdidier,,1600,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,98010100,FC Châtonnaye/Middes,,2100,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,2000778279,FC Schoenberg,,1800,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,2000778280,FC Sense-Oberland,,1800,plan,
+2. Liga AFF Gruppe 1,2,AFF,AFF1,2000778281,FC Haute-Gruyère,,1800,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,137902,FC Colombier,,2450,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,5725055,ASI Audax-Friul,,2250,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,5725061,Le Locle Sports,,2000,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,98010000,FC Marin-Sports,,1500,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,98010001,FC Hauterive,,2150,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,98010002,FC Cortaillod,,2250,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,98010105,FC Boudry,,1750,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,2000187223,FC Erguël,,2600,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,2000778282,FC Le Parc,,1800,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,2000778283,FC Le Communal Sport Le Locle,,1800,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,2000778284,FC Val-de-Travers,,1800,plan,
+2. Liga ANF Gruppe 1,2,ANF,ANF1,2000778285,FC Kosova NE,,1800,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,98009994,FC Onex,,2000,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,98009995,FC Plan-les-Ouates,,2500,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,98009998,FC Saint-Paul,,1000,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,98009999,CS Italien GE,,2450,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,98010103,FC Champel,,2400,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,2000025821,FC Kosova GE,,2350,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,2000289353,AS Charmilles,,1750,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,2000778286,US Meinier,,1800,plan,
+2. Liga ACGF Gruppe 1,2,ACGF,ACGF1,2000778287,FC Satigny,,1800,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,5725044,US Collombey-Muraz,,2250,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,5725054,FC Visp,,1600,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010009,FC Saxon Sports,,2000,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010010,FC Chippis,,2050,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010014,FC Brig-Glis,,2000,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010015,FC Fully,,2200,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010016,FC Saint-Maurice,,2300,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010017,FC Lens Chermignon,,1000,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010111,FC Leuk-Susten,,1500,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,98010113,FC Printse-Nendaz,,2250,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,2000778293,SC Lalden,,1800,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,2000778294,FC Vernayaz,,1800,plan,
+2. Liga WFV Gruppe 1,2,WFV,WFV1,2000778295,FC Vionnaz,,1800,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,1207,FC Schaan,,1750,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,5724410,Chur 97,,2900,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98000153,FC Glarus,,1750,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98000180,FC Buchs,,750,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98005747,FC Montlingen,,2300,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98009969,FC Rüthi,,750,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98010067,US Schluein Ilanz,,1500,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98010070,FC Bad Ragaz,,1500,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98010072,FC Rebstein,,1750,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98042271,FC Au-Berneck 05,,2100,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,98042456,FC Vaduz II,,2000,manual,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,2000175951,FC Rapperswil-Jona II,,1487,manual,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,2000778265,Valposchiavo Calcio,,1800,plan,
+2. Liga OFV Gruppe 1,2,OFV,OFV1,2000778266,FC Eschenbach SG,,1800,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,5727275,FC Amriswil,,2400,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98000391,FC Arbon 05,,1750,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98000844,FC Winkeln SG,,2400,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98002186,FC Bazenheid,,2700,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98003428,FC Wil 1900 II,,1645,manual,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98005750,FC Wängi,,1750,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98009970,FC Abtwil-Engelburg,,2250,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98009971,FC Tägerwilen,,2500,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,98010077,FC Bütschwil,,2200,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,2000778267,FC Tobel-Affeltrangen 1946,,1800,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,2000778268,FC Henau,,1800,plan,
+2. Liga OFV Gruppe 2,2,OFV,OFV2,2000778269,FC Romanshorn,,1800,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,5725059,FC Dürrenast,,1900,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98000382,FC Lerchenfeld,,2400,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98008702,FC Spiez,,2650,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98009930,FC Weissenstein Bern,,2100,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98009931,FC Interlaken,,2400,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98010050,FC Frutigen,,1800,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,98010051,SV Meiringen,,2000,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000122978,FC Bosporus,,2500,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000459443,FC Breitenrain II,,1660,manual,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000778253,FC Wyler Bern,,1800,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000778254,FC Oberdiessbach,,1800,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000778255,SCI Esperia 1927,,1800,plan,
+2. Liga FVBJ Gruppe 1,2,FVBJ,FVBJ1,2000778256,FC Goldstern,,1800,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,5725066,FC Aarberg,,2000,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,5725073,SV Lyss,,2500,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,5727116,FC Courrendlin-Courroux,,1500,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,5727260,FC Moutier,,2500,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,5727264,FC Herzogenbuchsee,,2100,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,69000897,FC Tavannes/Tramelan,,2600,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,98000233,FC Porrentruy,,2500,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,98009940,FC Grünstern,,2300,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,2000778257,FC Diaspora 2014,,1800,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,2000778258,Koppiger SV,,1800,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,2000778259,FC Aemme,,1800,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,2000778260,FC Bolligen,,1800,plan,
+2. Liga FVBJ Gruppe 2,2,FVBJ,FVBJ2,2000778261,Birse FC,,1800,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,137927,FC Horgen,,2000,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,5727259,FC Regensdorf,,2100,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98000113,FC Blue Stars Zürich,,2900,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98000148,FC Wollishofen,,1700,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98005741,FC Einsiedeln,,2200,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98009911,FC Unterstrass,,2800,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98009914,SC Siebnen,,1700,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98009915,FC Wiedikon ZH,,2250,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98009916,FC Urdorf,,2400,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98010036,FC Adliswil,,2600,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98010510,FC Wädenswil,,1750,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,98046810,FC Glattbrugg,,2000,plan,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,2000186447,FC Red Star ZH II,,1260,manual,
+2. Liga FVRZ Gruppe 1,2,FVRZ,FVRZ1,2000778264,FC Srbija ZH,,1800,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,1102349,FC Brüttisellen-Dietlikon,,1600,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,5727263,FC Bülach,,2500,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,5727276,FC Oberwinterthur,,1700,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98000251,FC Dübendorf,,2500,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98002501,FC Wiesendangen,,2100,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98002504,FC Pfäffikon,,1650,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98005474,SC Veltheim,,2200,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98005739,FC Bassersdorf,,2400,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98009910,FC Gossau (ZH),,2250,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98009912,FC Niederweningen,,1700,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98009913,FC Herrliberg,,2250,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,98049109,FC Embrach,,1700,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,2000778273,FC Greifensee,,1800,plan,
+2. Liga FVRZ Gruppe 2,2,FVRZ,FVRZ2,2000778274,FC Wald,,1800,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98000168,FC Echichens,,2600,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98008531,FC Gland,,2000,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98010018,FC Genolier-Begnins,,2450,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98010024,FC Forward-Morges,,2700,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98010028,FC Champvent,,1600,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98010030,FC Grandson-Tuileries,,2000,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,98010117,FC Bursins-Rolle-Perroy,,750,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,2000778288,FC Lonay,,1800,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,2000778289,FC Crans,,1800,plan,
+2. Liga ACVF Gruppe 1,2,ACVF,ACVF1,2000778290,FC Chavornay Sports,,1800,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,5723908,ES FC Malley LS,,1750,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,5725045,FC Dardania Lausanne,,2500,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98000309,FC La Sarraz-Eclépens,,3000,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98005959,FC Crissier,,2150,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98010019,FC Lutry,,2050,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98010022,FC Aigle,,2050,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98010119,FC Ecublens,,1600,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98010120,FC Rapid Montreux,,2100,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,98010124,FC Venoge,,2100,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,2000376045,FC Stade-Lausanne-Ouchy,,2600,manual,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,2000778291,FC Saint-Légier,,1800,plan,
+2. Liga ACVF Gruppe 2,2,ACVF,ACVF2,2000778292,FC Savigny-Forel,,1800,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,5724408,SC Zofingen,,2750,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98000646,FC Entfelden,,1600,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98009921,FC Kölliken,,1800,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98009923,FC Frick,,1800,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98009924,FC Menzo Reinach,,1750,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98010035,FC Oftringen,,1700,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98010042,SC Seengen,,1000,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98010043,FC Rupperswil,,1500,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,98030909,FC Gränichen,,2100,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,2000778296,FC Rohr,,1400,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,2000778297,FC Beinwil am See,,1400,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,2000778298,FC Othmarsingen,,1400,plan,
+3. Liga AFV Gruppe 1,3,AFV,AFV1,,FC Küttigen 2,ja,,plan-only,2000778250
+3. Liga AFV Gruppe 1,3,AFV,AFV1,,SC Schöftland 2,ja,,plan-only,98000197
+3. Liga AFV Gruppe 2,3,AFV,AFV2,98005705,FC Bremgarten,,2100,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,98009925,SV Würenlos,,1700,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,98009926,FC Sarmenstorf,,2300,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,98010128,FC Spreitenbach,,1600,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000089692,FC Niederwil,,1600,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778299,FC Fislisbach,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778300,FC Kappelerhof,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778301,FC Juventina Wettingen,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778302,FC Turgi,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778303,FC Veltheim,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778304,FC Neuenhof,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778305,FC Mellingen,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000778306,FC Merenschwand,,1400,plan,
+3. Liga AFV Gruppe 2,3,AFV,AFV2,2000779159,FC Baden 1897 3,ja,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,98005744,FC Belp,,2000,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,98009934,FC Allmendingen,,1750,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,98010049,Team SIMME/SAANE (FC Obersimmental),,1500,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,98046211,FC Köniz,ja,1480,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778307,FC Hünibach,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778308,FC Heimberg,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778309,FC Steffisburg,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778310,FC Rot-Schwarz,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778311,FC Rothorn,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,2000778312,FC Schwarzenburg,,1400,plan,
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,,FC Münsingen,ja,,plan-only,137922
+3. Liga FVBJ Gruppe 1,3,FVBJ,FVBJ1,,FC Lerchenfeld,ja,,plan-only,98000382
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,5725056,SC Bümpliz 78,,1250,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,5727244,FC Schönbühl a,,750,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,98009929,FC Wabern,,1750,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,98010046,FC Länggasse a,,2300,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,2000778313,SC Ittigen,,1400,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,2000778314,SC Thörishaus,,1400,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,2000778315,FC Makedonija,,1400,plan,
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,,FC Bern 1894,ja,,plan-only,5727245
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,,FC Breitenrain,ja,,plan-only,98000411
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,,FC Prishtina Bern,ja,,plan-only,98040199
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,,FC Muri-Gümligen,ja,,plan-only,98042421
+3. Liga FVBJ Gruppe 2,3,FVBJ,FVBJ2,,FC Weissenstein Bern,ja,,plan-only,98009930
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,5725062,FC Ostermundigen,,2300,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,98005473,SC Burgdorf 1898,,1600,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,98009927,FC Langnau,,1500,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,98009928,FC Konolfingen,,2400,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,98010047,FC Roggwil,,1600,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,2000778316,SV Slavonija Bern,,1400,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,2000778317,SC Grafenried,,1400,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,2000778318,SV Sumiswald,,1400,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,2000778319,FC Utzenstorf,,1400,plan,
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,,FC Länggasse b,ja,,plan-only,98010046
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,,FC Langenthal,ja,,plan-only,5724876
+3. Liga FVBJ Gruppe 3,3,FVBJ,FVBJ3,,FC Aemme,ja,,plan-only,2000778259
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,98005746,FC Zollikofen,,1600,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,98009932,SC Worb,,2000,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,98009942,SC Aegerten Brügg a,,1250,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,98010048,FC Diessbach/Dotzigen,,1500,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,98010056,FC Bethlehem BE,,1750,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,2000778320,FC Ins Müntschemier,,1400,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,2000778321,SC Rüti b. Büren,,1400,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,2000778322,FC Orpund Safnern,,1400,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,2000778323,FC Schüpfen,,1400,plan,
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,,FC Schönbühl b,ja,,plan-only,5727244
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,,FC Azzurri Bienne b,ja,,plan-only,98009938
+3. Liga FVBJ Gruppe 4,3,FVBJ,FVBJ4,,FC Aarberg,ja,,plan-only,5725066
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,5725068,US Boncourt a,,1500,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,98009938,FC Azzurri Bienne a,,1600,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,2000778324,FC La Neuveville-Lamboing,,1400,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,2000778325,FC Aurore Bienne,,1400,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,2000778326,FC Pieterlen,,1400,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,2000778327,FC Täuffelen,,1400,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,2000778328,FC Evilard,,1400,plan,
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,,FC Besa Biel/Bienne,ja,,plan-only,2000064916
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,,FC Grünstern,ja,,plan-only,98009940
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,,FC Tavannes/Tramelan,ja,,plan-only,69000897
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,,SC Aegerten Brügg b,ja,,plan-only,98009942
+3. Liga FVBJ Gruppe 5,3,FVBJ,FVBJ5,,FC Moutier,ja,,plan-only,5727260
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,5725067,FC Alle,,1600,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,98009935,FC Franches-Montagnes,,2200,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,98009939,FC Vicques,,1750,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,98009941,FC Develier,,2200,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,98010052,FC Glovelier,,1500,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,98010053,FC Val Terbi,,1600,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,2000778329,FC Boécourt,,1400,plan,
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,,US Boncourt b,ja,,plan-only,5725068
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,,SR Delémont,ja,,plan-only,105612
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,,FC Ajoie-Monterri,ja,,plan-only,2000027397
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,,FC Courrendlin-Courroux,ja,,plan-only,5727116
+3. Liga FVBJ Gruppe 6,3,FVBJ,FVBJ6,,FC Courtételle,ja,,plan-only,5723564
+3. Liga IFV Gruppe 1,3,IFV,IFV1,98000175,FC Sarnen,,2450,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,98002500,SC Steinhausen,,1650,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,98004836,FC Aegeri 1,,2000,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,98006583,FC Sins I,,2000,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,98009950,FC Altdorf I,,2050,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,2000099714,SC Schwyz,,1600,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,2000778330,FC Ebikon,,1400,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,2000778331,ESC Erstfeld II,,1400,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,2000778332,Weggiser SC,,1400,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,2000779158,SC Cham 23,ja,1400,plan,
+3. Liga IFV Gruppe 1,3,IFV,IFV1,,FC Rotkreuz II,ja,,plan-only,98010504
+3. Liga IFV Gruppe 1,3,IFV,IFV1,,Zug 94 II,ja,,plan-only,137934
+3. Liga IFV Gruppe 2,3,IFV,IFV2,98000154,FC Malters,,1700,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,98005369,FC Hochdorf,,1750,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,98010059,Luzerner SC I,,2200,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,98010060,FC Littau,,1500,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,2000778333,FC Südstern II,,1400,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,2000778334,FC Horw III,,1400,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,2000778335,Team Sarneraatal,,1400,plan,
+3. Liga IFV Gruppe 2,3,IFV,IFV2,,SC Kriens II,ja,,plan-only,105611
+3. Liga IFV Gruppe 2,3,IFV,IFV2,,SC Buochs II,ja,,plan-only,5724409
+3. Liga IFV Gruppe 2,3,IFV,IFV2,,FC Sursee,ja,,plan-only,137933
+3. Liga IFV Gruppe 2,3,IFV,IFV2,,SC Emmen II,ja,,plan-only,98006028
+3. Liga IFV Gruppe 2,3,IFV,IFV2,,SC Obergeissenstein II,ja,,plan-only,98009944
+3. Liga IFV Gruppe 3,3,IFV,IFV3,98009945,FC Ruswil,,1650,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,98009949,FC Entlebuch,,1750,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,98010058,FC Sempach,,2000,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778336,FC Dagmersellen,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778337,FC Grosswangen-Ettiswil,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778338,Hildisrieder SV,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778339,FC Wauwil-Egolzwil,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778340,FC Buttisholz,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778341,SK Root II,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778342,SC Eich,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778343,FC Nottwil II,,1400,plan,
+3. Liga IFV Gruppe 3,3,IFV,IFV3,2000778344,FC Zell,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,137915,FC Concordia Basel,,3800,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,5727262,FC Laufen,,2200,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,98008790,FC Oberdorf,,2200,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,98009954,FC Therwil,,2250,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,98035232,FC Dardania,,1700,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,2000778345,FC Ettingen,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,2000778346,FC Lausen 72,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,2000778347,FC Oberwil,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,2000779021,FC Liestal,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,2000779022,FC Allschwil,,1400,plan,
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,,FC Möhlin-Riburg/ACLI,ja,,plan-only,2000289379
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,,FC Bubendorf,ja,,plan-only,98010061
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,,FC Schwarz-Weiss b,ja,,plan-only,98010063
+3. Liga FVNWS Gruppe 1,3,FVNWS,FVNWS1,,FC Gelterkinden,ja,,plan-only,2000778263
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,5727265,FC Nordstern BS,,2350,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,98009952,FC Birsfelden,,2250,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,98009955,FC Rheinfelden 1909,,2000,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,98010063,FC Schwarz-Weiss a,,2150,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,2000778348,US Olympia 1963,,1400,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,2000778349,AC Rossoneri,,1400,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,2000778350,FC Srbija 1968,ja,1400,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,2000778351,FC Röschenz,,1400,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,2000778352,FC Blue Birds,,1400,plan,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,,FC Amicitia Riehen,ja,,plan-only,98005745
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,5725071,SC Dornach,,,plan-only,
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,,FC Aesch,ja,,plan-only,98009957
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,,FC Reinach,ja,,plan-only,5727267
+3. Liga FVNWS Gruppe 2,3,FVNWS,FVNWS2,,SV Muttenz,ja,,plan-only,5725074
+3. Liga OFV Gruppe 1,3,OFV,OFV1,1208,FC Triesenberg 1,,1750,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,5727272,FC Landquart 1,,750,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,98009966,FC Mels 1,,2250,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,98010069,FC Sargans 1,,1750,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000778353,FC Uznach,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000778354,FC Walenstadt,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000778355,FC Netstal,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000778356,FC Bonaduz,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000778357,CB Trun/Rabius,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,2000779079,FC Rapperswil-Jona 1,,1400,plan,
+3. Liga OFV Gruppe 1,3,OFV,OFV1,,FC Ems 1b,ja,,plan-only,98009965
+3. Liga OFV Gruppe 1,3,OFV,OFV1,,Chur 97 2,ja,,plan-only,5724410
+3. Liga OFV Gruppe 2,3,OFV,OFV2,5726214,FC Herisau 1,,2250,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,98005655,FC Diepoldsau-Schmitter 1,,1700,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,98009965,FC Ems 1a,,2250,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,98009968,FC Steinach 1,,2000,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,98010075,FC Appenzell 1,,1750,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,98010678,FC Staad 1,,1700,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,2000778358,FC Teufen,,1400,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,2000778359,FC Rotmonten SG,,1400,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,2000778360,FC Gams,,1400,plan,
+3. Liga OFV Gruppe 2,3,OFV,OFV2,,FC Montlingen 2,ja,,plan-only,98005747
+3. Liga OFV Gruppe 2,3,OFV,OFV2,,FC Rorschach-Goldach 17 2,ja,,plan-only,137940
+3. Liga OFV Gruppe 2,3,OFV,OFV2,,FC Widnau 2,ja,,plan-only,137941
+3. Liga OFV Gruppe 3,3,OFV,OFV3,98009967,FC Wittenbach 1,,2150,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,98010073,FC Weinfelden-Bürglen 1,,1000,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000112101,FC Bischofszell 1,,2250,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000188309,FC Besa 1,,2000,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000778361,SC Berg,,1400,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000778362,FC Sarajevo 92,,1400,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000778363,FC Neukirch-Egnach,,1400,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,2000778364,KF Labinoti,,1400,plan,
+3. Liga OFV Gruppe 3,3,OFV,OFV3,,FC Romanshorn 2,ja,,plan-only,2000778269
+3. Liga OFV Gruppe 3,3,OFV,OFV3,,FC Uzwil 3,ja,,plan-only,98009972
+3. Liga OFV Gruppe 3,3,OFV,OFV3,,AS Calcio Kreuzlingen 1,ja,,plan-only,137942
+3. Liga OFV Gruppe 3,3,OFV,OFV3,,FC Abtwil-Engelburg 2,ja,,plan-only,98009970
+3. Liga OFV Gruppe 4,3,OFV,OFV4,98000869,FC Sirnach 1,,2000,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,98009974,FC Wattwil Bunt 1929 1,,2000,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,98009975,FC Flawil 1,,2350,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,98046545,SC Bronschhofen 1,,2200,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778365,FC Ebnat-Kappel,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778366,FC Dussnang,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778367,FC Niederwil,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778368,FC Zuzwil,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778369,FC Münchwilen,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,2000778370,SC Aadorf,,1400,plan,
+3. Liga OFV Gruppe 4,3,OFV,OFV4,,FC Gossau 2,ja,,plan-only,106447
+3. Liga OFV Gruppe 4,3,OFV,OFV4,,FC Henau 2,ja,,plan-only,2000778268
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,5727269,GS Italgrenchen,,750,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,98009959,SC Blustavia,,2250,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,98009963,FC Bellach,,2000,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,98042417,FC Biberist,,2050,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778371,Türkischer SC Solothurn,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778372,FC Bettlach,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778373,FC Zuchwil,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778374,FC Leuzigen,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778375,Kurdischer FC Solothurn,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778376,Haltener SV,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,2000778876,SC Derendingen,,1400,plan,
+3. Liga SOFV Gruppe 1,3,SOFV,SOFV1,,FC Iliria,ja,,plan-only,98040200
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,98008806,FC Dulliken,,2150,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,98009958,FC Welschenrohr,,1600,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,98009962,FC Deitingen,,1500,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,98010079,FC Trimbach,,1600,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,98010081,FC Mümliswil,,1650,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,2000778377,FC Kestenholz,,1400,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,2000778378,Team WiWa,,1400,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,2000778379,FC Winznau,,1400,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,2000778380,FC Wangen b. O.,,1400,plan,
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,,FC Olten,ja,,plan-only,5727266
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,,FC Härkingen,ja,,plan-only,98005656
+3. Liga SOFV Gruppe 2,3,SOFV,SOFV2,,FC Subingen,ja,,plan-only,5725064
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,98009917,FC Kilchberg-Rüschlikon 1,,1750,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,98009918,FC Affoltern a/A 1,,1250,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,2000778381,FC Buttikon,,1400,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,2000778382,FC Wollerau,,1400,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,2000778383,FC Uitikon,,1400,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,2000778384,FC Richterswil,,1400,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,2000778385,FC Birmensdorf,,1400,plan,
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,,FC Wettswil-Bonstetten 2,ja,,plan-only,98008808
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,,FC Freienbach 2,ja,,plan-only,137939
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,,FC Lachen/Altendorf 2,ja,,plan-only,98048899
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,,FC Thalwil 2,ja,,plan-only,98005828
+3. Liga FVRZ Gruppe 1,3,FVRZ,FVRZ1,,FC Wädenswil 2,ja,,plan-only,98010510
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,5724404,FC Altstetten 1,,1600,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,98010037,FC Schlieren 1,,1600,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,98035331,SC YF Juventus 2,ja,1440,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,2000778386,FC Industrie Turicum,,1400,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,2000778387,FC Engstringen,,1400,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,2000778388,Racing Club ZH,,1400,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,2000778389,BC Albisrieden,,1400,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,2000778390,FC Republika Srpska,,1400,plan,
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,,FC Oetwil-Geroldswil 2,ja,,plan-only,2000427147
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,,FC Seefeld ZH 2,ja,,plan-only,5725176
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,,FC Dietikon 2,ja,,plan-only,98000450
+3. Liga FVRZ Gruppe 2,3,FVRZ,FVRZ2,,FC Wettswil-Bonstetten 3,ja,,plan-only,98008808
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,137926,FC Schwamendingen 1,,1900,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,5727257,FC Oerlikon/Polizei ZH 1,,2000,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,98005742,FC Witikon 1,,2250,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,98005843,FC Zürich-Affoltern 1,,1750,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,2000778392,G.S.I. Rümlang 1964,,1400,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,2000778393,FC Albania,,1400,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,2000778394,SV Seebach ZH,,1400,plan,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,,SV Höngg 2,ja,,plan-only,69005060
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,,FC Regensdorf 2,ja,,plan-only,5727259
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,,FC Unterstrass 2,ja,,plan-only,98009911
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,,FC Männedorf 2,ja,,plan-only,
+3. Liga FVRZ Gruppe 3,3,FVRZ,FVRZ3,,FC Kosova 2,ja,,plan-only,98005836
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,98005365,FC Wülflingen 1,,750,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,98008770,FC Kloten 1,,2300,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,98010039,FC Räterschen 1,,1500,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,2000778395,FC Glattfelden,,1400,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,2000778396,SV Rümlang,,1400,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,2000778397,FC Elgg,,1400,plan,
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,FC Bassersdorf 2,ja,,plan-only,98005739
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,FC Seuzach 2,ja,,plan-only,98005738
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,FC Brüttisellen-Dietlikon 2,ja,,plan-only,1102349
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,FC Bülach 2,ja,,plan-only,5727263
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,SC Veltheim 2,ja,,plan-only,98005474
+3. Liga FVRZ Gruppe 4,3,FVRZ,FVRZ4,,FC Dübendorf 2,ja,,plan-only,98000251
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,5726058,FC Phönix Seen 1,,2100,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,5727274,FC Beringen 1,,1750,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,98000023,FC Töss 1,,2000,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,98010040,FC Diessenhofen 1,,2250,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,98059569,FC Neftenbach 1,,1500,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,2000778398,FC Ellikon Marthalen,,1400,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,2000778399,FC Thayngen,,1400,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,2000778400,Club Reggina Svizzera,,1400,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,2000778401,Sporting Club Schaffhausen,,1400,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,2000778402,NK Dinamo Schaffhausen,,1400,plan,
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,,SV Schaffhausen 2,ja,,plan-only,5724407
+3. Liga FVRZ Gruppe 5,3,FVRZ,FVRZ5,,FC Wiesendangen 2,ja,,plan-only,98002501
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,5727253,FC Küsnacht 1,,2000,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,98009909,FC Wetzikon 1,,1500,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,98010038,FC Volketswil 1,,1750,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,98035328,FC Rüti 1,,2250,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,98035493,FC Hinwil 1,,1500,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,2000778391,FC Männedorf,,1400,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,2000778403,SC Zollikon,,1400,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,2000778404,FC Russikon,,1400,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,2000778405,FC Maur,,1400,plan,
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,,FC Herrliberg 2,ja,,plan-only,98009913
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,,FC Phönix Seen 2,ja,,plan-only,5726058
+3. Liga FVRZ Gruppe 6,3,FVRZ,FVRZ6,,FC Uster 2,ja,,plan-only,5727279
+3. Liga FTC Gruppe 1,3,FTC,FTC1,5727251,FC Stabio 1,,1750,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,98000116,FC Stella Capriasca,,750,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,98009980,FC Rancate,,1500,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778406,AS Coldrerio,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778407,AS Breganzona,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778408,FC Bioggio,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778409,FC Riva,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778410,SAV Vacallo,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778411,FC Ligornetto,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778412,ASM Arzo,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000778413,AS Basso Ceresio,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000779015,AC Taverne 2,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,2000779016,FC Melide 2,,1400,plan,
+3. Liga FTC Gruppe 1,3,FTC,FTC1,,FC Paradiso 2,ja,,plan-only,98010085
+3. Liga FTC Gruppe 2,3,FTC,FTC2,5723320,GC Biaschesi,,1750,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,5727255,Losone Sportiva,,1600,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,98005752,US Giubiasco,,1700,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,98009982,Gordola Calcio,,1500,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,98009983,AC Ravecchia,,2250,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,98010091,AS Minusio,,1600,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778414,US Verscio,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778415,AC Arbedo-Castione,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778416,GC Carassesi,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778417,AC Tenero-Contra,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778418,FC Moderna,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778419,FC Makedonija,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778420,AS Monteceneri,,1400,plan,
+3. Liga FTC Gruppe 2,3,FTC,FTC2,2000778421,FC Claro,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,98009989,FC Bas-Gibloux I,,1500,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,98010094,FC Siviriez I,,2100,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778422,FC Estavayer-le-Gibloux II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778423,FC Vuisternens/Mézières II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778424,FC Billens ll,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778425,FC La Sionge II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778426,FC Charmey II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778427,FC Broc II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778428,Haute-Sarine FC II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,2000778959,CS Romontois II,,1400,plan,
+3. Liga AFF Gruppe 1,3,AFF,AFF1,,FC Châtel-St-Denis II,ja,,plan-only,5725043
+3. Liga AFF Gruppe 1,3,AFF,AFF1,,FC Ursy II,ja,,plan-only,98010093
+3. Liga AFF Gruppe 2,3,AFF,AFF2,137920,FC Fribourg I,,2350,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,5725038,FC Marly I,,1750,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,98009985,FC Giffers-Tentlingen I,,1500,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,98009991,FC Murten I,,1000,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,98010097,FC Seisa 08 I,,750,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,98010153,FC Gurmels I,,1750,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,2000778429,FC Corminboeuf II,,1400,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,2000778430,FC Wünnewil-Flamatt II,,1400,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,2000778431,FC Schmitten II,,1400,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,2000778432,FC Tafers-Alterswil,,1400,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,2000778433,FC Courtepin-Misery-Courtion II,,1400,plan,
+3. Liga AFF Gruppe 2,3,AFF,AFF2,,FC Kerzers II,ja,,plan-only,98005654
+3. Liga AFF Gruppe 3,3,AFF,AFF3,98009986,FC Estavayer-le-Lac I,,1600,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,98010125,FC Avenches,,1750,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,98048900,FC Piamont I,,2050,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000184210,FC Matran I,,2200,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778434,FC Centre-Broye II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778435,FC Granges-Paccot II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778436,FC Sarine-Ouest II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778437,FC Fétigny/Ménières II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778438,FC Montagny II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778439,FC Cressier III,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778960,FC Cugy-Montet-Aumont-Murist II,,1400,plan,
+3. Liga AFF Gruppe 3,3,AFF,AFF3,2000778961,FC Portalban/Gletterens II,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,5725047,FC Geneva 1,,1650,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,98005650,FC Perly-Certoux 1,,2500,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,98040198,CS Interstar 1,,2300,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778440,Sporting Futebol Clube,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778441,FC Union Sud Américaine,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778442,FC Rapid Jonction Bosna,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778443,FC Etoile-Laconnex,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778915,Urania Genève Sport 2,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,2000778920,Signal FC Bernex-Confignon 2,,1400,plan,
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,,FC Plan-les-Ouates 2,ja,,plan-only,98009995
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,,AS Charmilles 2,ja,,plan-only,2000289353
+3. Liga ACGF Gruppe 1,3,ACGF,ACGF1,,FC Saint-Paul 2,ja,,plan-only,98009998
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,98005472,FC Versoix 1,,2250,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,98009996,Compesières FC 1,,1750,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,98010101,FC Aïre-le-Lignon 1,,2100,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,2000778444,FC City,,1400,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,2000778445,US Carouge FC,,1400,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,2000778446,FC Coheran,,1400,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,2000778447,Club Benfica Genève,,1400,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,2000778916,CS Chênois 2,,1400,plan,
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,,CS Italien GE 2,ja,,plan-only,98009999
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,,FC Collex-Bossy 2,ja,,plan-only,5727241
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,,FC Onex 2,ja,,plan-only,98009994
+3. Liga ACGF Gruppe 2,3,ACGF,ACGF2,,FC Champel 2,ja,,plan-only,98010103
+3. Liga ANF Gruppe 1,3,ANF,ANF1,98010003,FC Etoile-Sporting I,,1500,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,98010004,FC Béroche-Gorgier I,,2250,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,98010106,FC Corcelles Cormondrèche I,,750,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000027389,FC United Milvignes I,,750,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778448,FC La Sagne II,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778449,FC Helvetia NE,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778450,FC Espagnol NE II,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778451,FC Val-de-Ruz II,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778452,FC Bevaix II,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778930,FC Bôle II,,1400,plan,
+3. Liga ANF Gruppe 1,3,ANF,ANF1,2000778931,FC Val-de-Travers II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,98010006,FC Lusitanos I,,1500,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778453,Team Lignières-Landeron II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778454,FC Superga II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778455,FC Les Bois II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778456,NE Galaxy,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778932,FC Le Parc II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778933,FC Le Locle II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778934,FC Marin-Sports II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778935,FC Hauterive II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778936,FC Erguël II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,2000778937,FC Saint-Blaise II,,1400,plan,
+3. Liga ANF Gruppe 2,3,ANF,ANF2,,Team Landeron-Lignières I,,,plan-only,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,137912,FC Stade Nyonnais,,4450,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,98010020,Prangins Sport,,1000,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,2000778457,FC Chêne Aubonne,,1400,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,2000778458,FC Gingins,,1400,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,2000778918,FC Concordia LS II,,1400,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,2000778921,US Terre Sainte II,,1400,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,2000778923,FC Amical Saint-Prex II,,1400,plan,
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,,FC Genolier-Begnins II,ja,,plan-only,98010018
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,,FC Forward-Morges II,ja,,plan-only,98010024
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,,FC Lonay-Sport II,ja,,plan-only,2000778288
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,,FC Gland II,ja,,plan-only,98008531
+3. Liga ACVF Gruppe 1,3,ACVF,ACVF1,,FC Bursins-Rolle-Perroy II,ja,,plan-only,98010117
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,5723910,FC Bex I,,2000,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,5725050,FC Montreux-Sports I,,2000,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,5725051,FC Renens I,,2250,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,98010118,CS La Tour-de-Peilz I,,1600,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,98043498,Sport Lausanne Benfica I,,1600,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,2000778459,FC Puidoux-Chexbres,,1400,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,2000778460,Lausanne Nord,,1400,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,2000778461,Villeneuve-Sports,,1400,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,2000778924,Pully Football II,,1400,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,2000778925,Vevey-Sports II,,1400,plan,
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,,FC Saint-Légier II,ja,,plan-only,2000778291
+3. Liga ACVF Gruppe 2,3,ACVF,ACVF2,,FC Lutry II,ja,,plan-only,98010019
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,5725065,FC Valmont I,,750,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,98010027,FC Thierrens I,,2050,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,98010031,FC Bosna Yverdon I,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,98010122,FC Jorat-Mézières I,,1000,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,98010123,FC Donneloye I,,2250,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778462,FC Iliria Payerne,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778463,FC Veyron-Venoge,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778464,FC Yvonand,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778465,AS Haute-Broye,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778466,FC Etoile-Broye,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,2000778467,FC Centre Portugais d'Yverdon,,1400,plan,
+3. Liga ACVF Gruppe 3,3,ACVF,ACVF3,,FC Assens IB,ja,,plan-only,98010126
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,5725046,FC Epalinges I,,1700,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,69005058,FC Le Mont I,,2300,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,98008696,FC Orbe I,,1750,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,98010115,FC Azzurri 90 LS I,,2600,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,98010116,FC Pied du Jura I,,1600,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,98010126,FC Assens IA,,1500,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,2000778468,FC Le Talent,,1400,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,2000778469,FC Cheseaux,,1400,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,2000778470,AF LUC-Dorigny,,1400,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,2000778471,FC Echandens,,1400,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,2000778472,FC Poliez-Pittet,,1400,plan,
+3. Liga ACVF Gruppe 4,3,ACVF,ACVF4,,Lausanne Nord IB,ja,,plan-only,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,137923,FC Granges,,1000,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,98005366,FC Raron,,1600,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,98010012,FC Saint-Léonard,,2000,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,98010109,FC Steg,,1500,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,98010110,FC Crans-Montana,,1000,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,98035504,FC Salgesch,,1750,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,2000778473,FC Termen/Ried-Brig,,1400,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,2000778474,FC Chalais,,1400,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,2000778475,FC St. Niklaus,,1400,plan,
+3. Liga WFV Gruppe 1,3,WFV,WFV1,,FC Naters 3,ja,,plan-only,137908
+3. Liga WFV Gruppe 1,3,WFV,WFV1,,FC Brig-Glis 2,ja,,plan-only,98010014
+3. Liga WFV Gruppe 1,3,WFV,WFV1,,FC Sierre 2,ja,,plan-only,5725052
+3. Liga WFV Gruppe 2,3,WFV,WFV2,5723568,FC Bramois,,2250,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,98005743,FC La Combe,,1700,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,98010011,FC Conthey,,1950,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,98010114,FC Troistorrents,,1600,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778476,FC Orsières,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778477,FC Riddes,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778478,FC Leytron,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778479,FC Saillon,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778480,FC Evionnaz-Collonges,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,2000778481,US Ayent-Arbaz Grimsuat 2,,1400,plan,
+3. Liga WFV Gruppe 2,3,WFV,WFV2,,FC Monthey 2,ja,,plan-only,98004504
+3. Liga WFV Gruppe 2,3,WFV,WFV2,,US Collombey-Muraz 2,ja,,plan-only,5725044
+3. Liga WFV Gruppe 2,3,WFV,WFV2,,FC Grimisuat Ayent-Arbaz,,,plan-only,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778514,FC Aarburg,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778523,FC Ljiljan,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778524,FC Masis Aarau,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778525,FC Muhen,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778531,FC Türkiyemspor,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,2000778929,FC Aarau,,1000,plan,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Rothrist 2,ja,,plan-only,98009922
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Schönenwerd-Niedergösgen 2,ja,,plan-only,5727270
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Gränichen 2a,ja,,plan-only,98030909
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Erlinsbach 2,ja,,plan-only,2000778252
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Entfelden 2,ja,,plan-only,98000646
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Gontenschwil 1b,ja,,plan-only,
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,SC Schöftland 3,ja,,plan-only,98000197
+4. Liga AFV Gruppe 1,4,AFV,AFV1,,FC Küttigen 3,ja,,plan-only,2000778250
+4. Liga AFV Gruppe 2,4,AFV,AFV2,98001905,FC Meisterschwanden 1a,,1250,plan,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,2000778515,FC Ataspor,,1000,plan,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,2000778518,FC Buchs,,1000,plan,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,2000778521,FC Gontenschwil,,1000,plan,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,2000778528,FC Seon,,1000,plan,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Gränichen 2b,ja,,plan-only,98030909
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Muri 2a,ja,,plan-only,5727261
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Rohr 2,ja,,plan-only,2000778296
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Tägerig 1b,ja,,plan-only,
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Villmergen 2,ja,,plan-only,2000778248
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Wohlen 3,ja,,plan-only,137925
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Menzo Reinach 2,ja,,plan-only,98009924
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Sarmenstorf 2,ja,,plan-only,98009926
+4. Liga AFV Gruppe 2,4,AFV,AFV2,,FC Niederwil 2,ja,,plan-only,2000089692
+4. Liga AFV Gruppe 3,4,AFV,AFV3,98005749,FC Bünz-Maiengrün,,750,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778516,FC Auenstein,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778517,FC Birr,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778520,FC Falke Lupfig,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778522,FC Koblenz,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778527,FC Schinznach Bad,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,2000778530,FC Tägerig,,1000,plan,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Muri 2b,ja,,plan-only,5727261
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Meisterschwanden 1b,ja,,plan-only,98001905
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Mutschellen 2,ja,,plan-only,98010041
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Lenzburg 2,ja,,plan-only,98009920
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Niederlenz 2,ja,,plan-only,2000778247
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,SC Zurzach 1b,ja,,plan-only,
+4. Liga AFV Gruppe 3,4,AFV,AFV3,,FC Mellingen 2,ja,,plan-only,2000778305
+4. Liga AFV Gruppe 4,4,AFV,AFV4,98008779,FC Windisch,,2500,plan,
+4. Liga AFV Gruppe 4,4,AFV,AFV4,2000778519,FC Döttingen,,1000,plan,
+4. Liga AFV Gruppe 4,4,AFV,AFV4,2000778526,FC Obersiggenthal,,1000,plan,
+4. Liga AFV Gruppe 4,4,AFV,AFV4,2000778529,FC Suryoye Wasserschloss,,1000,plan,
+4. Liga AFV Gruppe 4,4,AFV,AFV4,2000778532,SC Zurzach,,1000,plan,
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Brugg 2,ja,,plan-only,5725070
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Wettingen 2,ja,,plan-only,98000611
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Klingnau 2,ja,,plan-only,98048897
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Frick 2,ja,,plan-only,98009923
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Spreitenbach 2,ja,,plan-only,98010128
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Turgi 2,ja,,plan-only,2000778302
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,SV Würenlos 2,ja,,plan-only,98009925
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Fislisbach 2,ja,,plan-only,2000778299
+4. Liga AFV Gruppe 4,4,AFV,AFV4,,FC Neuenhof 2,ja,,plan-only,2000778304
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,2000778600,FC EDO Simme,,1000,plan,
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,2000778614,FC Reichenbach,,1000,plan,
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,2000778877,FC Lerchenfeld b,ja,1000,plan,
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Frutigen,ja,,plan-only,98010050
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Interlaken,ja,,plan-only,98009931
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Spiez,ja,,plan-only,98008702
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Dürrenast b,ja,,plan-only,5725059
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Hünibach,ja,,plan-only,2000778307
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Allmendingen,ja,,plan-only,98009934
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,SV Meiringen,ja,,plan-only,98010051
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Heimberg,ja,,plan-only,2000778308
+4. Liga FVBJ Gruppe 1,4,FVBJ,FVBJ1,,FC Rot-Schwarz,ja,,plan-only,2000778310
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778589,FC Biglen,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778603,FC Gerzensee,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778604,FC Grosshöchstetten-Schlosswil,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778622,FC Wattenwil,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778625,Ostbärn FC,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778634,SV Kaufdorf,,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,2000778878,FC Münsingen,ja,1000,plan,
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,,FC Lerchenfeld a,ja,,plan-only,98000382
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,,FC Dürrenast a,ja,,plan-only,5725059
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,,SCI Esperia 1927,ja,,plan-only,2000778255
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,,FC Belp,ja,,plan-only,98005744
+4. Liga FVBJ Gruppe 2,4,FVBJ,FVBJ2,,FC Oberdiessbach,ja,,plan-only,2000778254
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778584,C.F. España,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778605,FC Jedinstvo,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778617,FC Sternenberg,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778623,FK Drina Bern,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778624,NK Tomislavgrad Bern,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778626,Portugal Futebol Clube,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778628,SC Holligen 94,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,2000778879,FC Weissenstein Bern b,,1000,plan,
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,,FC Bern 1894,ja,,plan-only,5727245
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,,FC Wabern,ja,,plan-only,98009929
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,,FC Zollikofen a,ja,,plan-only,98005746
+4. Liga FVBJ Gruppe 3,4,FVBJ,FVBJ3,,FC Schwarzenburg,ja,,plan-only,2000778312
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,2000778602,FC Galicia,,1000,plan,
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,2000778616,FC Stella Azzurra,,1000,plan,
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,2000778618,FC Stettlen 08,,1000,plan,
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,2000778911,FC Breitenrain,,1000,plan,
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,FC Sternenberg b,ja,,plan-only,
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,FC Weissenstein Bern a,ja,,plan-only,98009930
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,FC Goldstern,ja,,plan-only,2000778256
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,AS Italiana,ja,,plan-only,2000471266
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,FC Ostermundigen,ja,,plan-only,5725062
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,FC Wyler Bern,ja,,plan-only,2000778253
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,SC Worb,ja,,plan-only,98009932
+4. Liga FVBJ Gruppe 4,4,FVBJ,FVBJ4,,SC Bümpliz 78,ja,,plan-only,5725056
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778588,FC Aarwangen,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778590,FC Blau-Weiss Oberburg,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778593,FC Bützberg,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778607,FC Lotzwil-Madiswil,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778627,SC Ersigen,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,2000778629,SC Huttwil,,1000,plan,
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,FC Herzogenbuchsee,ja,,plan-only,5727264
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,FC Langenthal,ja,,plan-only,5724876
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,FC Aemme,ja,,plan-only,2000778259
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,FC Langnau,ja,,plan-only,98009927
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,SV Sumiswald,ja,,plan-only,2000778318
+4. Liga FVBJ Gruppe 5,4,FVBJ,FVBJ5,,Koppiger SV,ja,,plan-only,2000778258
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,2000778630,SC Jegenstorf,,1000,plan,
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,2000778631,SC Münchenbuchsee,,1000,plan,
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,2000778632,SC Radelfingen,,1000,plan,
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,2000778633,SC Wohlensee,,1000,plan,
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,2000778635,SV Port,,1000,plan,
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,FC Zollikofen b,ja,,plan-only,98005746
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,FC Kirchberg,ja,,plan-only,98009933
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,FC Prishtina Bern,ja,,plan-only,98040199
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,FC Schönbühl,ja,,plan-only,5727244
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,SV Lyss a,ja,,plan-only,5725073
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,SC Grafenried,ja,,plan-only,2000778317
+4. Liga FVBJ Gruppe 6,4,FVBJ,FVBJ6,,FC Schüpfen a,ja,,plan-only,2000778323
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,98009936,FC Büren a. A.,,1700,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,98010055,FC Lengnau,,1500,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,2000778592,FC Bözingen 34,,1000,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,2000778601,FC Etoile Biel,,1000,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,2000778611,FC Nidau,,1000,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,2000778620,FC United Hermrigen-Jens,,1000,plan,
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,SV Lyss b,ja,,plan-only,5725073
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,FC Schüpfen b,ja,,plan-only,2000778323
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,FC Ins Müntschemier,ja,,plan-only,2000778320
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,FC Grünstern,ja,,plan-only,98009940
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,FC Täuffelen,ja,,plan-only,2000778327
+4. Liga FVBJ Gruppe 7,4,FVBJ,FVBJ7,,FC Besa Biel/Bienne,ja,,plan-only,2000064916
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778583,Birse Football Club,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778585,CS Belprahon,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778586,CS Lecce,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778587,CS Vallon,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778591,FC Bosna Biel/Bienne,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778606,FC La Courtine,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778609,FC Madretsch,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778610,FC Mett,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,2000778612,FC Plagne,,1000,plan,
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,,FC La Neuveville-Lamboing,ja,,plan-only,2000778324
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,,FC Aurore Bienne,ja,,plan-only,2000778325
+4. Liga FVBJ Gruppe 8,4,FVBJ,FVBJ8,,FC Tavannes/Tramelan,ja,,plan-only,69000897
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,5725242,FC Bure a,,750,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,98000239,FC Pleigne,,750,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,2000778594,FC Clos du Doubs,,1000,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,2000778596,FC Courchapoix,,1000,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,2000778613,FC Rebeuvelier,,1000,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,2000778615,FC Soyhières,,1000,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,2000778619,FC Union-Sportive Montfaucon,,1000,plan,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,,FC Bassecourt,ja,,plan-only,98000117
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,,FC Val Terbi,ja,,plan-only,98010053
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,,SR Delémont,ja,,plan-only,105612
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,,FC Lugnez-Damphreux b,ja,,plan-only,
+4. Liga FVBJ Gruppe 9,4,FVBJ,FVBJ9,,FC Franches-Montagnes,ja,,plan-only,98009935
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778595,FC Coeuve,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778597,FC Courfaivre,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778598,FC Courtedoux,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778599,FC Courtemaîche,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778608,FC Lugnez-Damphreux,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,2000778621,FC Vendlincourt,,1000,plan,
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Bure b,ja,,plan-only,5725242
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Haute-Ajoie,ja,,plan-only,2000545369
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Porrentruy,ja,,plan-only,98000233
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Alle,ja,,plan-only,5725067
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Ajoie-Monterri,ja,,plan-only,2000027397
+4. Liga FVBJ Gruppe 10,4,FVBJ,FVBJ10,,FC Glovelier,ja,,plan-only,98010052
+4. Liga IFV Gruppe 1,4,IFV,IFV1,98005748,FC Muotathal,,750,plan,
+4. Liga IFV Gruppe 1,4,IFV,IFV1,2000778699,FC Hünenberg III,,1000,plan,
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,FC Ibach II,ja,,plan-only,98001978
+4. Liga IFV Gruppe 1,4,IFV,IFV1,98009948,FC Schattdorf,,,plan-only,
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,FC Brunnen II,ja,,plan-only,98009946
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,SC Goldau II,ja,,plan-only,5727256
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,FC Küssnacht a/R II,ja,,plan-only,5727258
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,SC Steinhausen IV,ja,,plan-only,98002500
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,FC Baar II,ja,,plan-only,98008267
+4. Liga IFV Gruppe 1,4,IFV,IFV1,,FC Altdorf II,ja,,plan-only,98009950
+4. Liga IFV Gruppe 2,4,IFV,IFV2,98010057,SC Menzingen I,,1750,plan,
+4. Liga IFV Gruppe 2,4,IFV,IFV2,2000778692,Eibuselection CF,,1000,plan,
+4. Liga IFV Gruppe 2,4,IFV,IFV2,2000778705,FC Walchwil,,1000,plan,
+4. Liga IFV Gruppe 2,4,IFV,IFV2,2000778914,SC Cham IV,,1000,ocr-cleaned,
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Ibach III,ja,,plan-only,98001978
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Hünenberg II,ja,,plan-only,
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Brunnen IV,ja,,plan-only,98009946
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,SC Cham III,ja,,plan-only,5725175
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Aegeri 2,ja,,plan-only,98004836
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Sins a,ja,,plan-only,98006583
+4. Liga IFV Gruppe 2,4,IFV,IFV2,,FC Perlen-Buchrain II,ja,,plan-only,98009947
+4. Liga IFV Gruppe 3,4,IFV,IFV3,2000778694,FC Adligenswil lll,,1000,plan,
+4. Liga IFV Gruppe 3,4,IFV,IFV3,2000778698,FC Hitzkirch,,1000,plan,
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Perlen-Buchrain III,ja,,plan-only,98009947
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Rothenburg II,ja,,plan-only,2000778246
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Malters,ja,,plan-only,98000154
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Littau II,ja,,plan-only,98010060
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Sempach III,ja,,plan-only,98010058
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Kickers Luzern ll,ja,,plan-only,5727250
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Ebikon II,ja,,plan-only,2000778330
+4. Liga IFV Gruppe 3,4,IFV,IFV3,,FC Hergiswil III,ja,,plan-only,98000340
+4. Liga IFV Gruppe 4,4,IFV,IFV4,2000778693,Engelberger SC,,1000,plan,
+4. Liga IFV Gruppe 4,4,IFV,IFV4,2000778695,FC Alpnach a,,1000,plan,
+4. Liga IFV Gruppe 4,4,IFV,IFV4,2000778700,FC Kerns,,1000,plan,
+4. Liga IFV Gruppe 4,4,IFV,IFV4,2000778702,FC Meggen II,,1000,plan,
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,FC Adligenswil ll,ja,,plan-only,
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,FC Hergiswil II,ja,,plan-only,98000340
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,FC Emmenbrücke b,ja,,plan-only,69005059
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,FC Horw,ja,,plan-only,2000778334
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,SC Kriens III,ja,,plan-only,105611
+4. Liga IFV Gruppe 4,4,IFV,IFV4,,Team Sarneraatal b,ja,,plan-only,2000778335
+4. Liga IFV Gruppe 5,4,IFV,IFV5,98035490,FC Wolhusen,,750,plan,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,2000778697,FC Escholzmatt-Marbach,,1000,plan,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,2000778701,FC Knutwil II,,1000,plan,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,2000778703,FC Schüpfheim,,1000,plan,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,,FC Hitzkirch II,ja,,plan-only,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,,FC Willisau II,ja,,plan-only,98030912
+4. Liga IFV Gruppe 5,4,IFV,IFV5,,FC Hochdorf 04,ja,,plan-only,98005369
+4. Liga IFV Gruppe 5,4,IFV,IFV5,,FC Buttisholz II,ja,,plan-only,2000778340
+4. Liga IFV Gruppe 5,4,IFV,IFV5,98009949,FC Entlebuch,,,plan-only,
+4. Liga IFV Gruppe 5,4,IFV,IFV5,2000778337,FC Grosswangen-Ettiswil,,,plan-only,
+4. Liga IFV Gruppe 6,4,IFV,IFV6,2000778696,FC Altbüron-Grossdietwil,,1000,plan,
+4. Liga IFV Gruppe 6,4,IFV,IFV6,2000778704,FC Triengen,,1000,plan,
+4. Liga IFV Gruppe 6,4,IFV,IFV6,2000778706,SC Nebikon,,1000,plan,
+4. Liga IFV Gruppe 6,4,IFV,IFV6,2000778707,SC Reiden b,,1000,plan,
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Sempach II,ja,,plan-only,98010058
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Emmenbrücke a,ja,,plan-only,69005059
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Willisau III,ja,,plan-only,98030912
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Schötz II,ja,,plan-only,137932
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Gunzwil II,ja,,plan-only,98029157
+4. Liga IFV Gruppe 6,4,IFV,IFV6,,FC Sursee,ja,,plan-only,137933
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,98009956,SV Sissach,,1750,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,98010515,FC Frenkendorf,,750,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778636,AC Virtus Liestal,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778641,FC Diegten Eptingen,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778642,FC Eiken,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778643,FC Kaiseraugst,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778645,FC Laufenburg-Kaisten,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778647,FC Stein,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,2000778649,GALAXY 1998,,1000,plan,
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,,FC Birsfelden,ja,,plan-only,98009952
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,,FC Wallbach-Zeiningen,ja,,plan-only,2000778251
+4. Liga FVNWS Gruppe 1,4,FVNWS,FVNWS1,,FC Oberdorf,ja,,plan-only,98008790
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,98010062,FC Telegraph BS,,1500,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,98010065,SC Steinen Basel,,1500,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778637,BCO Alemannia Basel,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778638,FC Bachletten 2020,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778646,FC Münchenstein,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778648,FC Türkgücü Basel,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778650,HNK Croatia Basel,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778651,SV Augst,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778652,SV Transmontanos Basel,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,2000778653,Vereinigte Sportfreunde,,1000,plan,
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,,AS Timau Basel,ja,,plan-only,98009953
+4. Liga FVNWS Gruppe 2,4,FVNWS,FVNWS2,,FC Schwarz-Weiss,ja,,plan-only,98010063
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,98010064,FC Arlesheim,,1500,plan,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,2000778639,FC Biel-Benken,,1000,plan,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,2000778640,FC Bosna Basel,,1000,plan,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,2000778644,FC Kleinlützel,,1000,plan,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Münchenstein b,ja,,plan-only,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,SC Münchenstein,ja,,plan-only,
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,SC Binningen,ja,,plan-only,98009951
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Oberwil,ja,,plan-only,2000778347
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Therwil,ja,,plan-only,98009954
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Dardania,ja,,plan-only,98035232
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Breitenbach,ja,,plan-only,5725069
+4. Liga FVNWS Gruppe 3,4,FVNWS,FVNWS3,,FC Laufen,ja,,plan-only,5727262
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778708,AC Bregaglia,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778709,CB Lumnezia,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778710,CB Surses,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778711,FC Celerina,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778716,FC Lenzerheide Valbella,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778717,FC Lusitanos de Samedan,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,2000778725,FC Thusis/Cazis,,1000,plan,
+4. Liga OFV Gruppe 1,4,OFV,OFV1,,Valposchiavo Calcio 2,ja,,plan-only,2000778265
+4. Liga OFV Gruppe 1,4,OFV,OFV1,,US Schluein Ilanz 2,ja,,plan-only,98010067
+4. Liga OFV Gruppe 1,4,OFV,OFV1,,FC Bonaduz 2,ja,,plan-only,2000778356
+4. Liga OFV Gruppe 2,4,OFV,OFV2,5622952,FC Triesen 1,,1750,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,98010066,FC Grabs 1,,1000,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,98042507,FC Balzers 2,ja,2000,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,98042512,USV Eschen/Mauren 2b,,1825,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,2000778714,FC Haag,,1000,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,2000778726,FC Trübbach,,1000,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,2000778727,FC Untervaz,,1000,plan,
+4. Liga OFV Gruppe 2,4,OFV,OFV2,,FC Mels 2a,ja,,plan-only,98009966
+4. Liga OFV Gruppe 2,4,OFV,OFV2,,FC Buchs 2,ja,,plan-only,98000180
+4. Liga OFV Gruppe 2,4,OFV,OFV2,,FC Bad Ragaz 2,ja,,plan-only,98010070
+4. Liga OFV Gruppe 3,4,OFV,OFV3,98010071,FC Flums 1,,1500,plan,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,98010076,FC Schmerikon 1,,1500,plan,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,2000778722,FC Rüti GL,,1000,plan,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,2000778729,FC Wagen,,1000,plan,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,2000778912,FC Rapperswil-Jona 2,,1000,plan,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Mels 2b,ja,,plan-only,98009966
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Linth 04 2,ja,,plan-only,98000628
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Rüti GL 1 Grp.,,,plan-only,
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Uznach 2,ja,,plan-only,2000778353
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Walenstadt 2,ja,,plan-only,2000778354
+4. Liga OFV Gruppe 3,4,OFV,OFV3,,FC Netstal 2,ja,,plan-only,2000778355
+4. Liga OFV Gruppe 4,4,OFV,OFV4,98010068,FC Sevelen 1,,1000,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,98042511,USV Eschen/Mauren 2a,,1825,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,98042516,FC Schaan 2,ja,875,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,98042521,FC Ruggell 2,ja,1125,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,98047309,FC Rheineck 1,,1600,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,2000474885,FC Vaduz 1,ja,2500,plan,
+4. Liga OFV Gruppe 4,4,OFV,OFV4,,FC Altstätten 2a,ja,,plan-only,98003819
+4. Liga OFV Gruppe 4,4,OFV,OFV4,,FC Au-Berneck 05 2,ja,,plan-only,98042271
+4. Liga OFV Gruppe 4,4,OFV,OFV4,,FC Diepoldsau-Schmitter 2,ja,,plan-only,98005655
+4. Liga OFV Gruppe 4,4,OFV,OFV4,,FC Rebstein 2,ja,,plan-only,98010072
+4. Liga OFV Gruppe 5,4,OFV,OFV5,98010074,FC St.Otmar 1,,1600,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,2000778713,FC Fortuna SG,,1000,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,2000778715,FC Heiden,,1000,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,2000778723,FC Speicher,,1000,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,2000778728,FC Urnäsch,,1000,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,2000778731,FK Jedinstvo SG,,1000,plan,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,,FC Altstätten 2b,ja,,plan-only,98003819
+4. Liga OFV Gruppe 5,4,OFV,OFV5,,FC Winkeln SG 2,ja,,plan-only,98000844
+4. Liga OFV Gruppe 5,4,OFV,OFV5,,FC Herisau 2,ja,,plan-only,5726214
+4. Liga OFV Gruppe 5,4,OFV,OFV5,,FC Speicher 1 Grp.,,,plan-only,
+4. Liga OFV Gruppe 5,4,OFV,OFV5,,FC Appenzell 2,ja,,plan-only,98010075
+4. Liga OFV Gruppe 6,4,OFV,OFV6,2000778730,FC Waldkirch-Bernhardzell 1997,,1000,plan,
+4. Liga OFV Gruppe 6,4,OFV,OFV6,2000778732,SC HOTA St. Gallen,,1000,plan,
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Steinach 2,ja,,plan-only,98009968
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,KF Dardania St. Gallen 2,ja,,plan-only,2000112087
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Neukirch-Egnach 2,ja,,plan-only,2000778363
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Romanshorn 3,ja,,plan-only,2000778269
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Niederwil 2,ja,,plan-only,2000778367
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Bischofszell 2,ja,,plan-only,2000112101
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Gossau 3,ja,,plan-only,106447
+4. Liga OFV Gruppe 6,4,OFV,OFV6,,FC Amriswil 2,ja,,plan-only,5727275
+4. Liga OFV Gruppe 7,4,OFV,OFV7,2000778712,FC Eschlikon,,1000,plan,
+4. Liga OFV Gruppe 7,4,OFV,OFV7,2000778718,FC Münsterlingen,,1000,plan,
+4. Liga OFV Gruppe 7,4,OFV,OFV7,2000778721,FC Pfyn,,1000,plan,
+4. Liga OFV Gruppe 7,4,OFV,OFV7,2000778724,FC Steckborn,,1000,plan,
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Tägerwilen 2,ja,,plan-only,98009971
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Weinfelden-Bürglen 2a,ja,,plan-only,98010073
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Wängi 2,ja,,plan-only,98005750
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Tobel-Affeltrangen 1946 2,ja,,plan-only,2000778267
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Frauenfeld 2a,ja,,plan-only,5723562
+4. Liga OFV Gruppe 7,4,OFV,OFV7,,FC Sirnach 2,ja,,plan-only,98000869
+4. Liga OFV Gruppe 8,4,OFV,OFV8,2000778719,FC Neckertal-Degersheim,,1000,plan,
+4. Liga OFV Gruppe 8,4,OFV,OFV8,2000778720,FC Niederstetten,,1000,plan,
+4. Liga OFV Gruppe 8,4,OFV,OFV8,2000778907,FC Uzwil 4,,1000,plan,
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Pfyn 1b,ja,,plan-only,
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Weinfelden-Bürglen 2b,ja,,plan-only,98010073
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Frauenfeld 2b,ja,,plan-only,5723562
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Kirchberg 1,ja,,plan-only,98009933
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Flawil 2,ja,,plan-only,98009975
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Zuzwil 2,ja,,plan-only,2000778368
+4. Liga OFV Gruppe 8,4,OFV,OFV8,,FC Bazenheid 2,ja,,plan-only,98002186
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,98008807,FC Luterbach,,1750,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,2000778734,F.K. Bratstvo,,1000,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,2000778738,FC Post Solothurn,,1000,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,2000778739,FC Selzach,,1000,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,2000778741,HNK Croatia,,1000,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,2000778742,Team Rüttenen-Flumenthal,,1000,plan,
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,FC Grenchen 15,ja,,plan-only,5724406
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,Türkischer SC Solothurn,ja,,plan-only,2000778371
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,FC Lommiswil,ja,,plan-only,98010084
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,FC Biberist,ja,,plan-only,98042417
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,FC Zuchwil,ja,,plan-only,2000778373
+4. Liga SOFV Gruppe 1,4,SOFV,SOFV1,,GS Italgrenchen,ja,,plan-only,5727269
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,2000778733,ASI Superga 1957,,1000,plan,
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,2000778735,FC Attiswil,,1000,plan,
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,2000778736,FC Canspor,,1000,plan,
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,2000778740,FC Wolfwil,,1000,plan,
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,2000779080,Team WiWa,,1000,plan,
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Gerlafingen,ja,,plan-only,98009960
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Riedholz,ja,,plan-only,2000778272
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Däniken-Gretzenbach b,ja,,plan-only,98009964
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,SC Blustavia,ja,,plan-only,98009959
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Subingen,ja,,plan-only,5725064
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Deitingen,ja,,plan-only,98009962
+4. Liga SOFV Gruppe 2,4,SOFV,SOFV2,,FC Niederbipp,ja,,plan-only,98010080
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,98009964,FC Däniken-Gretzenbach a,,1750,plan,
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,98010078,FC Oensingen,,1700,plan,
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,2000778737,FC Fortuna Olten,,1000,plan,
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Dulliken,ja,,plan-only,98008806
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Mümliswil,ja,,plan-only,98010081
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Klus-Balsthal,ja,,plan-only,2000778271
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Hägendorf,ja,,plan-only,98010082
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Kestenholz,ja,,plan-only,2000778377
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,SC Fulenbach,ja,,plan-only,98009961
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Winznau,ja,,plan-only,2000778379
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Welschenrohr,ja,,plan-only,98009958
+4. Liga SOFV Gruppe 3,4,SOFV,SOFV3,,FC Olten,ja,,plan-only,5727266
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,2000778667,FC Feusisberg-Schindellegi,,1000,plan,
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,2000778670,FC Hausen a/A,,1000,plan,
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,2000778679,FC Oberrieden,,1000,plan,
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Horgen 2,ja,,plan-only,137927
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Richterswil 2,ja,,plan-only,2000778384
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Affoltern a/A 2,ja,,plan-only,98009918
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Einsiedeln 2,ja,,plan-only,98005741
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Buttikon 2,ja,,plan-only,2000778381
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Langnau a/A 2,ja,,plan-only,
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Lachen/Altendorf 3,ja,,plan-only,98048899
+4. Liga FVRZ Gruppe 1,4,FVRZ,FVRZ1,,FC Freienbach 3,ja,,plan-only,137939
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,98006347,FC United Zürich 1,,1750,plan,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,2000778655,Benfica Clube de Zurique,,1000,plan,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,2000778659,FC Bosna Zürich,,1000,plan,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,2000778660,FC Brasil Suisse,,1000,plan,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,2000778673,FC Langnau a/A,,1000,plan,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Hausen a/A 2,ja,,plan-only,
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Kilchberg-Rüschlikon 2,ja,,plan-only,98009917
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Urdorf 2,ja,,plan-only,98009916
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Thalwil 3,ja,,plan-only,98005828
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Wollishofen 2,ja,,plan-only,98000148
+4. Liga FVRZ Gruppe 2,4,FVRZ,FVRZ2,,FC Adliswil 2,ja,,plan-only,98010036
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,5725072,Inter Club Zurigo 1,,1500,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,2000778656,Centro Lusitano Zurich,,1000,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,2000778669,FC Galatasaray,,1000,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,2000778671,FC Hellas,,1000,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,2000778688,NK Croatia ZH,,1000,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,2000778690,SC Wipkingen ZH,,1000,plan,
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,,SV Höngg 3,ja,,plan-only,69005060
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,,FC Wiedikon ZH 2,ja,,plan-only,98009915
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,,FC Altstetten 2,ja,,plan-only,5724404
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,,FC Red Star ZH 3,ja,,plan-only,5724946
+4. Liga FVRZ Gruppe 3,4,FVRZ,FVRZ3,,FC Industrie Turicum 2,ja,,plan-only,2000778386
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,98009919,FC Wallisellen 1,,1600,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,2000778654,Amedspor Zürich,,1000,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,2000778661,FC Buchs-Dällikon,,1000,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,2000778664,FC Dielsdorf,,1000,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,2000778678,FC Oberglatt,,1000,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,2000778681,FC Rafzerfeld,,1000,plan,
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,,FC Glattfelden 2,ja,,plan-only,2000778395
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,,FC Niederweningen 2,ja,,plan-only,98009912
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,,FC Glattbrugg 2,ja,,plan-only,98046810
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,,SV Rümlang 2,ja,,plan-only,2000778396
+4. Liga FVRZ Gruppe 4,4,FVRZ,FVRZ4,,FC Regensdorf 3,ja,,plan-only,5727259
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778657,Cholfirst United,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778663,FC Büsingen,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778677,FC Neunkirch,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778682,FC Ramsen,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778683,FC Schleitheim,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778685,FC Stammheim,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778686,FC Stein am Rhein,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778691,VFC Neuhausen 90,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,2000778891,SV Schaffhausen 3,,1000,plan,
+4. Liga FVRZ Gruppe 5,4,FVRZ,FVRZ5,,FC Neftenbach 2,ja,,plan-only,98059569
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,5727278,FC Effretikon 1,,1700,plan,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,98005740,FC Tössfeld 1,,750,plan,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,2000778672,FC Kempttal,,1000,plan,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,2000778687,FC Weisslingen,,1000,plan,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,2000778689,SC Winterthur United,,1000,plan,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,FC Dielsdorf 2,ja,,plan-only,
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,FC Töss 2,ja,,plan-only,98000023
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,FC Oberwinterthur 2,ja,,plan-only,5727276
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,FC Seuzach 3,ja,,plan-only,98005738
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,FC Embrach 2,ja,,plan-only,98049109
+4. Liga FVRZ Gruppe 6,4,FVRZ,FVRZ6,,SC Veltheim 3,ja,,plan-only,98005474
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,2000778668,FC Fällanden,,1000,plan,
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,2000778676,FC Neumünster,,1000,plan,
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,2000778684,FC Schwerzenbach,,1000,plan,
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Wallisellen 2,ja,,plan-only,98009919
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,Zürich City SC 2,ja,,plan-only,2000170183
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,SC Zollikon 3,ja,,plan-only,2000778403
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Unterstrass 3,ja,,plan-only,98009911
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Pfäffikon 3,ja,,plan-only,98002504
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Bassersdorf 3,ja,,plan-only,98005739
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Oerlikon/Polizei ZH 2,ja,,plan-only,5727257
+4. Liga FVRZ Gruppe 7,4,FVRZ,FVRZ7,,FC Schwamendingen 2,ja,,plan-only,137926
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,2000778665,FC Egg,,1000,plan,
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,2000778674,FC Meilen,,1000,plan,
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,2000778675,FC Mönchaltorf,,1000,plan,
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,SC Zollikon 2,ja,,plan-only,2000778403
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,Racing Club ZH 2,ja,,plan-only,2000778388
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,FC Seefeld ZH 3,ja,,plan-only,5725176
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,FC Greifensee 2,ja,,plan-only,2000778273
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,FC Stäfa 1895 3,ja,,plan-only,98000956
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,FC Küsnacht 2,ja,,plan-only,5727253
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,FC Witikon 2,ja,,plan-only,98005742
+4. Liga FVRZ Gruppe 8,4,FVRZ,FVRZ8,,SV Seebach ZH 2,ja,,plan-only,2000778394
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,2000778658,FC Bauma,,1000,plan,
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,2000778662,FC Bäretswil,,1000,plan,
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,2000778666,FC Fehraltorf,,1000,plan,
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,2000778680,FC Oetwil am See,,1000,plan,
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Effretikon 2,ja,,plan-only,5727278
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Pfäffikon 2,ja,,plan-only,98002504
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Stäfa 1895 2,ja,,plan-only,98000956
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Rüti 2,ja,,plan-only,98035328
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Gossau 2,ja,,plan-only,98009910
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Wetzikon 2,ja,,plan-only,98009909
+4. Liga FVRZ Gruppe 9,4,FVRZ,FVRZ9,,FC Uster 3,ja,,plan-only,5727279
+4. Liga FTC Gruppe 1,4,FTC,FTC1,98009984,FC Savosa-Massagno,,1750,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778562,AC Arosio,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778563,AC Lema,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778564,AS Cademario,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778565,AS Comano,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778567,AS Maroggia,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778571,CO Boglia Cadro,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778572,FC Insubrica,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778574,FC Origlio-Ponte Capriasca,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778576,FC Pura,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000778580,US Monte Carasso,,1000,plan,
+4. Liga FTC Gruppe 1,4,FTC,FTC1,2000779017,AS Novazzano 2,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,98010087,Leventina Calcio,,1600,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778566,AS Gorduno,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778568,AS Riarena,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778569,AS Tegna,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778570,Blenio Calcio,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778573,FC Intragna,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778575,FC Preonzo,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778577,FC Someo,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778578,FK Drina Iragna,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778579,Moesano Calcio,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778581,US Pro Daro,,1000,plan,
+4. Liga FTC Gruppe 2,4,FTC,FTC2,2000778582,US Sant' Antonino,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,98009992,FC Semsales,,1500,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778540,FC Bossonnens,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778542,FC Château-d'Oex,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778548,FC Gruyère-Lac,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778549,FC La Combert II,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778550,FC Le Crêt/Porsel/St-Martin,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778551,FC Massonnens,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778558,FC St-Georges Attalens,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778560,FC Vuadens II,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778962,FC La Tour/Le Pâquier II,,1000,plan,
+4. Liga AFF Gruppe 1,4,AFF,AFF1,2000778963,FC Haute-Gruyère II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000064525,FC Central FR I,,1600,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778556,FC Riaz II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778559,FC Villaz/Villarimboud II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778964,FC Farvagny/Ogoz II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778965,FC Villars-sur-Glâne II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778966,FC Corminboeuf II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778967,FC Sarine-Ouest II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778968,FC Bas-Gibloux II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778969,FC Richemond II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778970,FC Gumefens/Sorens II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,2000778971,FC Estavayer-le-Gibloux II,,1000,plan,
+4. Liga AFF Gruppe 2,4,AFF,AFF2,,FC Saint-Aubin/Vallon Ib,ja,,plan-only,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778547,FC Grolley,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778552,FC Montbrelloz II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778553,FC Nuvilly,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778555,FC Ressudens II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778557,FC Saint-Aubin/Vallon,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778561,US Cheyres-Châbles-Font,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778972,FC Fétigny/Ménières II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778973,FC Domdidier II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778974,FC Courtepin-Misery-Courtion II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778975,FC Estavayer-le-Lac II,,1000,plan,
+4. Liga AFF Gruppe 3,4,AFF,AFF3,2000778976,FC Centre-Broye II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778543,FC Courgevaux,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778544,FC Cudrefin,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778545,FC Etoile-Sport II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778546,FC Givisiez,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778977,FC Fribourg II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778978,FC Gurmels II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778979,FC Wünnewil-Flamatt II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778980,FC Murten II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,2000778981,FC Marly II,,1000,plan,
+4. Liga AFF Gruppe 4,4,AFF,AFF4,,FC Sense-Oberland IIb,ja,,plan-only,2000778280
+4. Liga AFF Gruppe 4,4,AFF,AFF4,,SC Düdingen IIIb,ja,,plan-only,5725058
+4. Liga AFF Gruppe 5,4,AFF,AFF5,98005873,FC Vully-Sport,,750,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,98010096,FC Bösingen I,,1500,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,2000778541,FC Brünisried II,,1000,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,2000778554,FC Rechthalten-St.Ursen,,1000,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,2000778982,FC Sense-Oberland IIa,,1000,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,2000778983,SC Düdingen IIIa,,1000,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,2000778984,FC Ueberstorf II,,1000,plan,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,,FC Gruyère-Lac Ib,ja,,plan-only,
+4. Liga AFF Gruppe 5,4,AFF,AFF5,,FC Tafers-Alterswil II,ja,,plan-only,2000778432
+4. Liga AFF Gruppe 5,4,AFF,AFF5,,FC Seisa 08 II,ja,,plan-only,98010097
+4. Liga AFF Gruppe 5,4,AFF,AFF5,,FC Giffers-Tentlingen II,ja,,plan-only,98009985
+4. Liga AFF Gruppe 5,4,AFF,AFF5,,FC Cressier II,ja,,plan-only,2000778439
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,5725323,FC Donzelle 1,,1600,plan,
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,2000778483,F.C. Association des Portugais,,1000,plan,
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,2000778485,FC Genève United,,1000,plan,
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,2000778486,FC Rhexia-Vessy,,1000,plan,
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,2000778490,US Lecce Genève,,1000,plan,
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC Aïre-le-Lignon 2,ja,,plan-only,98010101
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC Vernier 3,ja,,plan-only,98005751
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,CS Interstar 2,ja,,plan-only,98040198
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC Plan-les-Ouates 3,ja,,plan-only,98009995
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC Perly-Certoux 2,ja,,plan-only,98005650
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC Rapid Jonction Bosna 2,ja,,plan-only,2000778442
+4. Liga ACGF Gruppe 1,4,ACGF,ACGF1,,FC City 3,ja,,plan-only,2000778444
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,5724967,FC Puplinge 1,,750,plan,
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,2000778482,CD Cerceda-Genève,,1000,plan,
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,2000778484,FC Famalicão de Genève,,1000,plan,
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,2000778487,SRD Galaica Onex,,1000,plan,
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,2000778919,USI Azzurri 2,,1000,plan,
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,FC City 2,ja,,plan-only,2000778444
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,FC Satigny 2,ja,,plan-only,2000778287
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,Meyrin FC 3,ja,,plan-only,137906
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,US Meinier 3,ja,,plan-only,2000778286
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,FC Kosova 2,ja,,plan-only,2000025821
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,Lancy FC 3,ja,,plan-only,137910
+4. Liga ACGF Gruppe 2,4,ACGF,ACGF2,,FC Etoile-Laconnex 2,ja,,plan-only,2000778443
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,98009997,FC Choulex 1,,1500,plan,
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,2000778488,US Genève-Poste FC,,1000,plan,
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,2000778489,US Genève-Ville,,1000,plan,
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,2000778917,FC Veyrier Sports 2,,1000,plan,
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,FC Donzelle 2,ja,,plan-only,5725323
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,US Meinier 2,ja,,plan-only,2000778286
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,Compesières FC 2,ja,,plan-only,98009996
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,FC Versoix 2,ja,,plan-only,98005472
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,FC Saint-Paul 3,ja,,plan-only,98009998
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,CS Chênois 3,ja,,plan-only,137903
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,FC Union Sud Américaine 2,ja,,plan-only,2000778441
+4. Liga ACGF Gruppe 3,4,ACGF,ACGF3,,FC Coheran 2,ja,,plan-only,2000778446
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778534,FC Cornaux,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778536,FC Môtiers,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778539,US Villeret,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778938,ASI Audax-Friul II,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778939,FC Bosna Neuchâtel II,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778940,Team Lignières-Landeron II,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778941,FC Val-de-Travers III,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778943,FC Val-de-Ruz III,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778944,FC Superga II,,1000,plan,
+4. Liga ANF Gruppe 1,4,ANF,ANF1,2000778945,FC Les Bois II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778533,Cressier Sport 2019,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778535,FC Les Brenets,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778537,FC Peseux Comète,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778538,Grpm des Marais (AS Vallée),,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778942,FC Val-de-Ruz II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778946,FC Boudry II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778947,FC Colombier II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778948,FC Cortaillod II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778949,FC Corcelles Cormondrèche II,,1000,plan,
+4. Liga ANF Gruppe 2,4,ANF,ANF2,2000778950,FC La Sagne II,,1000,plan,
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,2000778497,FC Etoy,,1000,plan,
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,2000778498,FC Gimel-Bière,,1000,plan,
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,2000778499,FC Italia Nyon,,1000,plan,
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,2000778507,FC Tolochenaz,,1000,plan,
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Genolier-Begnins III,ja,,plan-only,98010018
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Crans II,ja,,plan-only,2000778289
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Gingins II,ja,,plan-only,2000778458
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Lonay-Sport III,ja,,plan-only,2000778288
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Gland III,ja,,plan-only,98008531
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Echichens II,ja,,plan-only,98000168
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Chêne Aubonne II,ja,,plan-only,2000778457
+4. Liga ACVF Gruppe 1,4,ACVF,ACVF1,,FC Amical Saint-Prex III,ja,,plan-only,84152882
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,2000778493,FC Bussigny,,1000,plan,
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,2000778513,Ouest Lausanne,,1000,plan,
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Tolochenaz IB,ja,,plan-only,
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Crissier II,ja,,plan-only,98005959
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Ecublens II,ja,,plan-only,98010119
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,Pully Football III,ja,,plan-only,5727144
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Renens II,ja,,plan-only,5725051
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Azzurri 90 LS II,ja,,plan-only,98010115
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Epalinges II,ja,,plan-only,5725046
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Yvorne IB,ja,,plan-only,
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Dardania Lausanne II,ja,,plan-only,5725045
+4. Liga ACVF Gruppe 2,4,ACVF,ACVF2,,FC Prilly-Sports IB,ja,,plan-only,98010026
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,98010026,FC Prilly-Sports IA,,1600,plan,
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,2000778491,CS Chavannes Epenex,,1000,plan,
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,2000778501,FC Montcherand,,1000,plan,
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,2000778502,FC Nord Gros de Vaud,,1000,plan,
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,2000778511,FC Villars-Tiercelin,,1000,plan,
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC Echallens Région III,ja,,plan-only,137911
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC La Sarraz-Eclépens II,ja,,plan-only,98000309
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC Cheseaux II,ja,,plan-only,2000778469
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,Sport Lausanne Benfica II,ja,,plan-only,98043498
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC Venoge II,ja,,plan-only,98010124
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC Pied du Jura II,ja,,plan-only,98010116
+4. Liga ACVF Gruppe 3,4,ACVF,ACVF3,,FC Le Mont II,ja,,plan-only,69005058
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,98009988,FC Ependes,,1000,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,98010029,FC Granges Marnand,,1500,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,2000778492,FC Azzurri Yverdon,,1000,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,2000778494,FC Chavannes-le-Chêne,,1000,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,2000778495,FC Corcelles-Payerne,,1000,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,2000778504,FC Romanel,,1000,plan,
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Thierrens II,ja,,plan-only,98010027
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Bavois III,ja,,plan-only,98003437
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Etoile-Broye II,ja,,plan-only,2000778466
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Bosna Yverdon II,ja,,plan-only,98010031
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Chavornay Sports II,ja,,plan-only,2000778290
+4. Liga ACVF Gruppe 4,4,ACVF,ACVF4,,FC Donneloye II,ja,,plan-only,98010123
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,5723913,FC Baulmes I,,2100,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,98040201,FC Vallorbe-Ballaigues I,,1750,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778496,FC Etoile Bonvillars,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778503,FC Rances,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778505,FC Sainte-Croix/La Sagne,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778509,FC Vallon du Nozon,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778510,FC Vallée de Joux,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,2000778926,FC Champagne Sports II,,1000,plan,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,,FC Corcelles-Payerne IB,ja,,plan-only,
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,,FC Champvent II,ja,,plan-only,98010028
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,,FC Grandson-Tuileries II,ja,,plan-only,98010030
+4. Liga ACVF Gruppe 5,4,ACVF,ACVF5,,FC Orbe II,ja,,plan-only,98008696
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,98010127,FC Atlantic Vevey,,1600,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778500,FC Leysin,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778506,FC Slavia LS,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778508,FC Turc Lausanne,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778512,FC Yvorne,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778927,Racing Club Lausanne II,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,2000778928,FC Vignoble II,,1000,plan,
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,,FC Montreux-Sports II,ja,,plan-only,5725050
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,,CS La Tour-de-Peilz II,ja,,plan-only,98010118
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,,FC Saint-Légier III,ja,,plan-only,2000778291
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,,FC Aigle II,ja,,plan-only,98010022
+4. Liga ACVF Gruppe 6,4,ACVF,ACVF6,,FC Rapid-Montreux II,ja,,plan-only,98010120
+4. Liga WFV Gruppe 1,4,WFV,WFV1,2000778743,FC Agarn Turtmann,,1000,plan,
+4. Liga WFV Gruppe 1,4,WFV,WFV1,2000778750,FC Region Goms,,1000,plan,
+4. Liga WFV Gruppe 1,4,WFV,WFV1,2000778751,FC Saas Fee,,1000,plan,
+4. Liga WFV Gruppe 1,4,WFV,WFV1,2000778752,FC Stalden,,1000,plan,
+4. Liga WFV Gruppe 1,4,WFV,WFV1,2000778753,FC Varen,,1000,plan,
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC Leuk-Susten 2,ja,,plan-only,98010111
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC Salgesch 2,ja,,plan-only,98035504
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC Visp 2,ja,,plan-only,5725054
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,SC Lalden 2,ja,,plan-only,2000778293
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC Termen/Ried-Brig 2,ja,,plan-only,2000778473
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC St. Niklaus 2,ja,,plan-only,2000778475
+4. Liga WFV Gruppe 1,4,WFV,WFV1,,FC Sierre 3,ja,,plan-only,5725052
+4. Liga WFV Gruppe 2,4,WFV,WFV2,2000437090,FC Châteauneuf,,500,plan,
+4. Liga WFV Gruppe 2,4,WFV,WFV2,2000778744,FC Anniviers,,1000,plan,
+4. Liga WFV Gruppe 2,4,WFV,WFV2,2000778748,FC Miège,,1000,plan,
+4. Liga WFV Gruppe 2,4,WFV,WFV2,2000778754,GS Val d'Hérens,,1000,plan,
+4. Liga WFV Gruppe 2,4,WFV,WFV2,2000779082,US Ayent-Arbaz Grimsuat 2,,1000,plan,
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Printse-Nendaz 2,ja,,plan-only,98010113
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Savièse 2,ja,,plan-only,5727242
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Chermignon Lens 2,ja,,plan-only,98010017
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Crans-Montana 2,ja,,plan-only,98010110
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Chippis 2,ja,,plan-only,98010010
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Saint-Léonard 2,ja,,plan-only,98010012
+4. Liga WFV Gruppe 2,4,WFV,WFV2,,FC Bramois 2,ja,,plan-only,5723568
+4. Liga WFV Gruppe 3,4,WFV,WFV3,98010013,FC Vétroz,,1000,plan,
+4. Liga WFV Gruppe 3,4,WFV,WFV3,2000778746,FC Chamoson,,1000,plan,
+4. Liga WFV Gruppe 3,4,WFV,WFV3,2000778747,FC Erde,,1000,plan,
+4. Liga WFV Gruppe 3,4,WFV,WFV3,2000778749,FC Noble-Contrée,,1000,plan,
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Châteauneuf 2,ja,,plan-only,2000437090
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Savièse 3,ja,,plan-only,5727242
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Bramois 3,ja,,plan-only,5723568
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Riddes 2,ja,,plan-only,2000778477
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Conthey 2,ja,,plan-only,98010011
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Ardon 2,ja,,plan-only,
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Saillon 2,ja,,plan-only,2000778479
+4. Liga WFV Gruppe 3,4,WFV,WFV3,,FC Fully 3,ja,,plan-only,98010015
+4. Liga WFV Gruppe 4,4,WFV,WFV4,5727240,FC Massongex,,750,plan,
+4. Liga WFV Gruppe 4,4,WFV,WFV4,69003731,FC Bagnes,,1700,ocr-cleaned,
+4. Liga WFV Gruppe 4,4,WFV,WFV4,98010112,US Espérance Saint-Gingolph,,750,plan,
+4. Liga WFV Gruppe 4,4,WFV,WFV4,2000778745,FC Ardon,,1000,plan,
+4. Liga WFV Gruppe 4,4,WFV,WFV4,2000778755,US Port-Valais,,1000,plan,
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Fully 2,ja,,plan-only,98010015
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Saxon Sports 2,ja,,plan-only,98010009
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Vernayaz 2,ja,,plan-only,2000778294
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Vionnaz 2,ja,,plan-only,2000778295
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Orsières 2 Liddes,ja,,plan-only,2000778476
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC La Combe 2,ja,,plan-only,98005743
+4. Liga WFV Gruppe 4,4,WFV,WFV4,,FC Saint-Maurice 2,ja,,plan-only,98010016
+5. Liga AFV Gruppe 1,5,AFV,AFV1,2000778772,FC Mladost Aarau,,700,plan,
+5. Liga AFV Gruppe 1,5,AFV,AFV1,2000778773,HNK Adria Aarau,,700,plan,
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Aarburg 2,ja,,plan-only,2000778514
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Erlinsbach 3,ja,,plan-only,2000778252
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,SC Zofingen 2,ja,,plan-only,5724408
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Oftringen 2,ja,,plan-only,98010035
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Kölliken 2,ja,,plan-only,98009921
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Schönenwerd-Niedergösgen 3,ja,,plan-only,5727270
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Suhr 2,ja,,plan-only,98005368
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Muhen 2,ja,,plan-only,2000778525
+5. Liga AFV Gruppe 1,5,AFV,AFV1,,FC Rothrist 3,ja,,plan-only,98009922
+5. Liga AFV Gruppe 2,5,AFV,AFV2,2000778771,FC Mexmur Aargau,,700,plan,
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Villmergen 3,ja,,plan-only,2000778248
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Rohr 3,ja,,plan-only,2000778296
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Rupperswil 2,ja,,plan-only,98010043
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,SC Seengen 2,ja,,plan-only,98010042
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Merenschwand 2,ja,,plan-only,2000778306
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Seon 2,ja,,plan-only,2000778528
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Menzo Reinach 3,ja,,plan-only,98009924
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Othmarsingen 2,ja,,plan-only,2000778298
+5. Liga AFV Gruppe 2,5,AFV,AFV2,,FC Beinwil am See 2,ja,,plan-only,2000778297
+5. Liga AFV Gruppe 3,5,AFV,AFV3,2000778770,FC Energie Beznau,,700,plan,
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Würenlingen 2,ja,,plan-only,2000778249
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Bremgarten 2,ja,,plan-only,98005705
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Birr 2,ja,,plan-only,2000778517
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Mutschellen 3,ja,,plan-only,98010041
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Bünz-Maiengrün 2,ja,,plan-only,98005749
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Veltheim 2,ja,,plan-only,2000778303
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Klingnau 3,ja,,plan-only,98048897
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Windisch 2,ja,,plan-only,98008779
+5. Liga AFV Gruppe 3,5,AFV,AFV3,,FC Schinznach Bad 2,ja,,plan-only,2000778527
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,2000778791,BEO Athletic,,700,plan,
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,2000778794,FC Fortuna Thun,,700,plan,
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,2000778808,Team SIMME/SAANE (FC Sarina),,700,plan,
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Steffisburg a,ja,,plan-only,2000778309
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Interlaken,ja,,plan-only,98009931
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Frutigen a,ja,,plan-only,98010050
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Reichenbach,ja,,plan-only,2000778614
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC EDO Simme,ja,,plan-only,2000778600
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Rothorn,ja,,plan-only,2000778311
+5. Liga FVBJ Gruppe 1,5,FVBJ,FVBJ1,,FC Allmendingen,ja,,plan-only,98009934
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,98010045,FC Rubigen,,750,plan,
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,2000778799,FC Rüschegg / Schwarzenburg,,700,plan,
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,2000778893,FC Frutigen b,,700,plan,
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Steffisburg b,ja,,plan-only,2000778309
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Gerzensee,ja,,plan-only,2000778603
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Wattenwil,ja,,plan-only,2000778622
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Konolfingen,ja,,plan-only,98009928
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Muri-Gümligen,ja,,plan-only,98042421
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Belp,ja,,plan-only,98005744
+5. Liga FVBJ Gruppe 2,5,FVBJ,FVBJ2,,FC Thun,ja,,plan-only,514173
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,2000778801,FC Ticino Bern,,700,plan,
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,2000778880,FC Bern 1894,ja,700,plan,
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,2000779160,FC Köniz,ja,700,plan,
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,FC Länggasse,ja,,plan-only,98010046
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,SC Thörishaus a,ja,,plan-only,2000778314
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,SC Holligen 94,ja,,plan-only,2000778628
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,SC Worb a,ja,,plan-only,98009932
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,C.F. España,ja,,plan-only,2000778584
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,FC Wyler Bern,ja,,plan-only,2000778253
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,FC Bethlehem BE a,ja,,plan-only,98010056
+5. Liga FVBJ Gruppe 3,5,FVBJ,FVBJ3,,FC Jedinstvo,ja,,plan-only,2000778605
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,2000778807,SpVgg Viktoria Bern,,700,plan,
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,2000778905,SC Burgdorf 1898 c,,700,plan,
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SC Thörishaus b,ja,,plan-only,2000778314
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,FC Bethlehem BE b,ja,,plan-only,98010056
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SC Wohlensee,ja,,plan-only,2000778633
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SC Münchenbuchsee a,ja,,plan-only,2000778631
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SV Slavonija Bern,ja,,plan-only,2000778316
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SC Ittigen,ja,,plan-only,2000778313
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,SC Bümpliz 78,ja,,plan-only,5725056
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,Portugal Futebol Clube,ja,,plan-only,2000778626
+5. Liga FVBJ Gruppe 4,5,FVBJ,FVBJ4,,FC Wabern,ja,,plan-only,98009929
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,2000778800,FC Steckholz,,700,plan,
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,2000778802,FC Trubschachen,,700,plan,
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,2000778805,KF Shqiponja,,700,plan,
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,SC Burgdorf 1898 a,ja,,plan-only,98005473
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,FC Utzenstorf,ja,,plan-only,2000778319
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,FC Lotzwil-Madiswil,ja,,plan-only,2000778607
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,SC Huttwil a,ja,,plan-only,2000778629
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,FC Herzogenbuchsee,ja,,plan-only,5727264
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,SC Ersigen,ja,,plan-only,2000778627
+5. Liga FVBJ Gruppe 5,5,FVBJ,FVBJ5,,FC Roggwil,ja,,plan-only,98010047
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,2000778803,FC Walperswil,,700,plan,
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,SC Burgdorf 1898 b,ja,,plan-only,98005473
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,SC Münchenbuchsee b,ja,,plan-only,2000778631
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,SC Huttwil b,ja,,plan-only,2000778629
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,FC Aarberg a,ja,,plan-only,5725066
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,FC Goldstern,ja,,plan-only,2000778256
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,SC Jegenstorf,ja,,plan-only,2000778630
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,FC United Hermrigen-Jens,ja,,plan-only,2000778620
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,SC Aegerten Brügg,ja,,plan-only,98009942
+5. Liga FVBJ Gruppe 6,5,FVBJ,FVBJ6,,Koppiger SV,ja,,plan-only,2000778258
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,2000778806,SC Wileroltigen,,700,plan,
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,2000778881,FC Aarberg b,ja,700,plan,
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Pieterlen,ja,,plan-only,2000778326
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Lengnau,ja,,plan-only,98010055
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Etoile Biel b,ja,,plan-only,2000778601
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,SC Rüti b. Büren,ja,,plan-only,2000778321
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Büren a. A.,ja,,plan-only,98009936
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Diessbach/Dotzigen,ja,,plan-only,98010048
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,FC Ins Müntschemier,ja,,plan-only,2000778320
+5. Liga FVBJ Gruppe 7,5,FVBJ,FVBJ7,,SC Radelfingen,ja,,plan-only,2000778632
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,2000778796,FC Iberico-Macedonia Bienne,,700,plan,
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,2000778797,FC Orvin,,700,plan,
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,2000778804,HNK Zagreb Biel,,700,plan,
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,2000778882,FC Grünstern,ja,700,plan,
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Etoile Biel a,ja,,plan-only,2000778601
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Orpund Safnern,ja,,plan-only,2000778322
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,CS Lecce,ja,,plan-only,2000778586
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Nidau,ja,,plan-only,2000778611
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Madretsch,ja,,plan-only,2000778609
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Aurore Bienne,ja,,plan-only,2000778325
+5. Liga FVBJ Gruppe 8,5,FVBJ,FVBJ8,,FC Azzurri Bienne,ja,,plan-only,98009938
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,2000778795,FC Haute-Sorne,,700,plan,
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,2000778798,FC Perrefitte,,700,plan,
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,2000778883,SR Delémont,ja,700,plan,
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,FC La Courtine,ja,,plan-only,2000778606
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,FC Rebeuvelier,ja,,plan-only,2000778613
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,FC Courfaivre,ja,,plan-only,2000778597
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,CS Vallon,ja,,plan-only,2000778587
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,Birse Football Club,ja,,plan-only,2000778583
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,FC Vicques,ja,,plan-only,98009939
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,FC Franches-Montagnes,ja,,plan-only,98009935
+5. Liga FVBJ Gruppe 9,5,FVBJ,FVBJ9,,CS Belprahon,ja,,plan-only,2000778585
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,2000778792,FC Bonfol,,700,plan,
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,2000778793,FC Fontenais,,700,plan,
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Develier,ja,,plan-only,98009941
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Boécourt,ja,,plan-only,2000778329
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Courtételle,ja,,plan-only,5723564
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Courrendlin-Courroux,ja,,plan-only,5727116
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,US Boncourt,ja,,plan-only,5725068
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Coeuve,ja,,plan-only,2000778595
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,FC Courtedoux,ja,,plan-only,2000778598
+5. Liga FVBJ Gruppe 10,5,FVBJ,FVBJ10,,Fc Lugnez-Damphreux,ja,,plan-only,2000778608
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000778843,Blau Weiss Zug,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000778846,FC Flüelen,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000778895,FC Ibach IV,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000778896,FC Brunnen III,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779025,SC Schwyz 23,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779027,ESC Erstfeld II,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779029,SC Steinhausen III,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779030,FC Muotathal,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779031,FC Schattdorf,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779032,Weggiser SC,,700,plan,
+5. Liga IFV Gruppe 1,5,IFV,IFV1,2000779096,FC Brunnen III,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000778886,FC Sursee,ja,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779033,FC Schüpfheim,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779034,FC Ruswil II,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779036,SC Reiden b,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779037,FC Zell,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779038,FC Escholzmatt-Marbach,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779039,FC Nottwil II,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779040,FC Malters a,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779042,FC Wolhusen,,700,plan,
+5. Liga IFV Gruppe 2,5,IFV,IFV2,2000779043,FC Entlebuch,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000778884,SC Cham V,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779026,SC Schwyz II,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779028,SC Steinhausen II,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779044,SC Menzingen II,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779045,FC Küssnacht a/R III,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779047,FC Meggen III,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779048,Zug 94 III,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779049,SC Goldau III,,700,plan,
+5. Liga IFV Gruppe 3,5,IFV,IFV3,2000779050,FC Aegeri 3,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779035,FC Ruswil III,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779051,FC Hochdorf III,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779052,FC Dagmersellen,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779053,FC Knutwil II,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779054,FC Grosswangen-Ettiswil,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779055,FC Altbüron-Grossdietwil,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779056,FC Wauwil-Egolzwil,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779057,SC Nebikon,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,2000779058,FC Schötz III,,700,plan,
+5. Liga IFV Gruppe 4,5,IFV,IFV4,,FC Eschenbach II,ja,,plan-only,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779041,FC Malters b,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779059,SC Eich,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779060,FC Horw III,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779062,FC Gunzwil III,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779063,FC Rothenburg III,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779065,FC Luzern II,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779067,FC Alpnach b,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779068,Hildisrieder SV,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,2000779069,SC Emmen III,,700,plan,
+5. Liga IFV Gruppe 5,5,IFV,IFV5,,FC Eschenbach III,ja,,plan-only,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000778847,FC Inter Altstadt,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000778848,FC Lungern,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000778885,SC Kriens IIII,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779061,FC Horw IV,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779066,FC Alpnach a,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779070,Luzerner SC II,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779071,SC Buochs III,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779072,FC Stans,,700,plan,
+5. Liga IFV Gruppe 6,5,IFV,IFV6,2000779073,FC Südstern II,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000778844,FC Dietwil,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000778899,FC Emmenbrücke IV,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779046,FC Meggen II,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779064,FC Luzern I,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779074,FC Sins b,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779075,FC Hünenberg III,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779076,FC Adligenswil lll,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779077,SK Root II,,700,plan,
+5. Liga IFV Gruppe 7,5,IFV,IFV7,2000779078,FC Baar III,,700,plan,
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,2000778812,FC Arisdorf,,700,plan,
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,2000778909,SV Muttenz,ja,700,plan,
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Pratteln,ja,,plan-only,98005370
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Bubendorf,ja,,plan-only,98010061
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,SV Sissach,ja,,plan-only,98009956
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Möhlin-Riburg/ACLI,ja,,plan-only,2000289379
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Laufenburg-Kaisten,ja,,plan-only,2000778645
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Diegten Eptingen,ja,,plan-only,2000778641
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Wallbach-Zeiningen,ja,,plan-only,2000778251
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Lausen 72,ja,,plan-only,2000778346
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,FC Rheinfelden 1909,ja,,plan-only,98009955
+5. Liga FVNWS Gruppe 1,5,FVNWS,FVNWS1,,AC Virtus Liestal,ja,,plan-only,2000778636
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000778813,FC Caipiranha Reinach,,700,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000778816,FC Riederwald,,700,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000778820,SC Soleita Hofstetten,,700,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000778910,SC Binningen,ja,700,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000779024,SC Dornach,,1400,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,2000779157,FC Münchenstein,ja,700,plan,
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Zwingen,ja,,plan-only,2000778262
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Arlesheim,ja,,plan-only,98010064
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Breitenbach,ja,,plan-only,5725069
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Therwil,ja,,plan-only,98009954
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Röschenz,ja,,plan-only,2000778351
+5. Liga FVNWS Gruppe 2,5,FVNWS,FVNWS2,,FC Ettingen,ja,,plan-only,2000778345
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778810,Atletico Basel,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778811,BCO Alemannia Basel / BVB,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778814,FC Ferad,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778815,FC Polizei Basel,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778818,FF Brüglingen Basel,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778819,SC Basel Nord,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,2000778875,SC Bebbi United Basel,,700,plan,
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,,Vereinigte Sportfreunde,ja,,plan-only,2000778653
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,,SV Transmontanos Basel a,ja,,plan-only,2000778652
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,,BSC Old Boys,ja,,plan-only,69002643
+5. Liga FVNWS Gruppe 3,5,FVNWS,FVNWS3,,FC Blue Birds a,ja,,plan-only,2000778352
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,2000778809,ASC Sparta-Helvetik,,700,plan,
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,2000778817,FC Sportfreunde 1924,,700,plan,
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,2000778821,US Bottecchia BS,,700,plan,
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,2000778906,FC Schwarz-Weiss,ja,700,plan,
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,SV Transmontanos Basel b,ja,,plan-only,2000778652
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,FC Blue Birds b,ja,,plan-only,2000778352
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,FC Ferad b,ja,,plan-only,
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,VfR Kleinhüningen,ja,,plan-only,2000471302
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,FC Nordstern BS,ja,,plan-only,5727265
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,FC Telegraph BS,ja,,plan-only,98010062
+5. Liga FVNWS Gruppe 4,5,FVNWS,FVNWS4,,AS Timau Basel,ja,,plan-only,98009953
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778849,CB Laax,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778851,FC Davos,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778855,FC Orion Chur,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778861,SC Rhäzüns,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778862,US Danis-Tavanasa,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,2000778863,US Rueun,,700,plan,
+5. Liga OFV Gruppe 1,5,OFV,OFV1,,CB Trun/Rabius 2 Grp.,ja,,plan-only,2000778357
+5. Liga OFV Gruppe 1,5,OFV,OFV1,,CB Lumnezia 2,ja,,plan-only,2000778709
+5. Liga OFV Gruppe 1,5,OFV,OFV1,,FC Thusis/Cazis 2,ja,,plan-only,2000778725
+5. Liga OFV Gruppe 2,5,OFV,OFV2,98042508,FC Balzers 3,ja,2000,plan,
+5. Liga OFV Gruppe 2,5,OFV,OFV2,98042520,FC Triesenberg 2,ja,875,plan,
+5. Liga OFV Gruppe 2,5,OFV,OFV2,2000778858,FC Taminatal,,700,plan,
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Bad Ragaz 3,ja,,plan-only,98010070
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Landquart 2,ja,,plan-only,5727272
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Eschenbach 2b,ja,,plan-only,2000778266
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Untervaz 2,ja,,plan-only,2000778727
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Schwanden 1b Grp.,ja,,plan-only,
+5. Liga OFV Gruppe 2,5,OFV,OFV2,,FC Trübbach 2,ja,,plan-only,2000778726
+5. Liga OFV Gruppe 3,5,OFV,OFV3,98042519,FC Triesen 2,ja,875,plan,
+5. Liga OFV Gruppe 3,5,OFV,OFV3,2000778852,FC Kosova 19,,700,plan,
+5. Liga OFV Gruppe 3,5,OFV,OFV3,2000778857,FC Schwanden,,700,plan,
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Eschenbach 2a,ja,,plan-only,2000778266
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Schwanden 1a Grp.,,,plan-only,
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Weesen 2,ja,,plan-only,98009973
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Wagen 2,ja,,plan-only,2000778729
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Glarus 2,ja,,plan-only,98000153
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Sargans 2,ja,,plan-only,98010069
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Uznach 3,ja,,plan-only,2000778353
+5. Liga OFV Gruppe 3,5,OFV,OFV3,,FC Flums 2,ja,,plan-only,98010071
+5. Liga OFV Gruppe 4,5,OFV,OFV4,2000474916,FC Ruggell 3,ja,1125,plan,
+5. Liga OFV Gruppe 4,5,OFV,OFV4,2000778901,FC Altstätten 3,,700,plan,
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Rüthi 2,ja,,plan-only,98009969
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Rebstein 3,ja,,plan-only,98010072
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Montlingen 3,ja,,plan-only,98005747
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Grabs 2,ja,,plan-only,98010066
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Buchs 3,ja,,plan-only,98000180
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Gams 2,ja,,plan-only,2000778360
+5. Liga OFV Gruppe 4,5,OFV,OFV4,,FC Sevelen 2,ja,,plan-only,98010068
+5. Liga OFV Gruppe 5,5,OFV,OFV5,98030914,FC St. Margrethen 1,,1600,plan,
+5. Liga OFV Gruppe 5,5,OFV,OFV5,2000778856,FC Rorschacherberg,,700,plan,
+5. Liga OFV Gruppe 5,5,OFV,OFV5,2000778887,FC Rorschach-Goldach 17 3b,,700,plan,
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Arbon 05 2,ja,,plan-only,98000391
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Widnau 3,ja,,plan-only,137941
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Au-Berneck 05 3,ja,,plan-only,98042271
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Rheineck 2,ja,,plan-only,98047309
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Diepoldsau-Schmitter 3,ja,,plan-only,98005655
+5. Liga OFV Gruppe 5,5,OFV,OFV5,,FC Staad 2,ja,,plan-only,98010678
+5. Liga OFV Gruppe 6,5,OFV,OFV6,2000778850,FC Bühler,,700,plan,
+5. Liga OFV Gruppe 6,5,OFV,OFV6,2000778854,FC NextGen. United,,700,plan,
+5. Liga OFV Gruppe 6,5,OFV,OFV6,2000778859,LCF Academy,,700,plan,
+5. Liga OFV Gruppe 6,5,OFV,OFV6,2000778860,NK Ban,,700,plan,
+5. Liga OFV Gruppe 6,5,OFV,OFV6,2000778902,FC Amriswil 3b,,700,plan,
+5. Liga OFV Gruppe 6,5,OFV,OFV6,,FC Fortuna SG 2,ja,,plan-only,2000778713
+5. Liga OFV Gruppe 6,5,OFV,OFV6,,FC Besa 2,ja,,plan-only,2000188309
+5. Liga OFV Gruppe 6,5,OFV,OFV6,,FC Rotmonten SG 2,ja,,plan-only,2000778359
+5. Liga OFV Gruppe 6,5,OFV,OFV6,,FC Abtwil-Engelburg 3,ja,,plan-only,98009970
+5. Liga OFV Gruppe 7,5,OFV,OFV7,2000778888,FC Romanshorn 4,,700,plan,
+5. Liga OFV Gruppe 7,5,OFV,OFV7,2000778903,FC Weinfelden-Bürglen 3,,700,plan,
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Rorschach-Goldach 17 3a,ja,,plan-only,137940
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Amriswil 3a,ja,,plan-only,5727275
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Wittenbach 2,ja,,plan-only,98009967
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Münsterlingen 2,ja,,plan-only,2000778718
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Neukirch-Egnach 3,ja,,plan-only,2000778363
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,FC Waldkirch-Bernhardzell 1997 2,ja,,plan-only,2000778730
+5. Liga OFV Gruppe 7,5,OFV,OFV7,,SC Berg 2b,ja,,plan-only,2000778361
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,SC Berg 2a,ja,,plan-only,2000778361
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Wil 1900 2,ja,,plan-only,130820
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Pfyn 2,ja,,plan-only,2000778721
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Wängi 3,ja,,plan-only,98005750
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,SC Bronschhofen 2,ja,,plan-only,98046545
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,SC Aadorf 2b,ja,,plan-only,2000778370
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Steckborn 2,ja,,plan-only,2000778724
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Münchwilen 2b,ja,,plan-only,2000778369
+5. Liga OFV Gruppe 8,5,OFV,OFV8,,FC Niederstetten 2,ja,,plan-only,2000778720
+5. Liga OFV Gruppe 9,5,OFV,OFV9,2000778853,FC Littenheid,,700,plan,
+5. Liga OFV Gruppe 9,5,OFV,OFV9,2000778894,FC Kirchberg 2,,700,plan,
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,SC Aadorf 2a,ja,,plan-only,2000778370
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Münchwilen 2a,ja,,plan-only,2000778369
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Bütschwil 2,ja,,plan-only,98010077
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Neckertal-Degersheim 2,ja,,plan-only,2000778719
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Ebnat-Kappel 2,ja,,plan-only,2000778365
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Wattwil Bunt 1929 2,ja,,plan-only,98009974
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Eschlikon 2,ja,,plan-only,2000778712
+5. Liga OFV Gruppe 9,5,OFV,OFV9,,FC Dussnang 2,ja,,plan-only,2000778366
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,2000778864,CIS Solettese,,700,plan,
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,2000779081,Team Rüttenen-Flumenthal,,700,plan,
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Leuzigen,ja,,plan-only,2000778374
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Lommiswil,ja,,plan-only,98010084
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,SC Derendingen,ja,,plan-only,2000366994
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Selzach,ja,,plan-only,2000778739
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Riedholz,ja,,plan-only,2000778272
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Post Solothurn,ja,,plan-only,2000778738
+5. Liga SOFV Gruppe 1,5,SOFV,SOFV1,,FC Biberist,ja,,plan-only,98042417
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,2000778866,FC Egerkingen,,700,plan,
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Uskana Olten b,ja,,plan-only,
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Mümliswil,ja,,plan-only,98010081
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Härkingen,ja,,plan-only,98005656
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,2000778378,Team WiWa,,,plan-only,
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Wolfwil,ja,,plan-only,2000778740
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Luterbach,ja,,plan-only,98008807
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,Haltener SV,ja,,plan-only,2000778376
+5. Liga SOFV Gruppe 2,5,SOFV,SOFV2,,FC Oensingen,ja,,plan-only,98010078
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,2000778865,FC Azzurri Niedergösgen,,700,plan,
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,2000778867,FC Uskana Olten,,700,plan,
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,2000778868,SV Alpha,,700,plan,
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,2000778869,US Oltenese,,700,plan,
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,2000778889,FC Olten,ja,700,plan,
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,,FC Kappel,ja,,plan-only,2000778270
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,,FC Fortuna Olten,ja,,plan-only,2000778737
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,,FC Wangen b. O.,ja,,plan-only,2000778380
+5. Liga SOFV Gruppe 3,5,SOFV,SOFV3,,FC Trimbach,ja,,plan-only,98010079
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,2000778831,FC Knonau-Mettmenstetten,,700,plan,
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,2000778840,Sportclub Hedingen,,700,plan,
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Urdorf 3,ja,,plan-only,98009916
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,SC Siebnen 2,ja,,plan-only,98009914
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Wollerau 2,ja,,plan-only,2000778382
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Wädenswil 3,ja,,plan-only,98010510
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Feusisberg-Schindellegi 2,ja,,plan-only,2000778667
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Kilchberg-Rüschlikon 3,ja,,plan-only,98009917
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Einsiedeln 3,ja,,plan-only,98005741
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Horgen 3,ja,,plan-only,137927
+5. Liga FVRZ Gruppe 1,5,FVRZ,FVRZ1,,FC Oberrieden 2,ja,,plan-only,2000778679
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,2000778828,FC Hakoah ZH,,700,plan,
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,2000778829,FC Hard Zürich,,700,plan,
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,2000778836,FFC Lionesses,,700,plan,
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,2000778913,FC Red Star ZH 4,,700,plan,
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,FC Engstringen 2,ja,,plan-only,2000778387
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,FC Wollishofen 3,ja,,plan-only,98000148
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,FC Srbija ZH 2,ja,,plan-only,2000778264
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,FC Blue Stars ZH 2,ja,,plan-only,98000113
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,FC Schlieren 2,ja,,plan-only,98010037
+5. Liga FVRZ Gruppe 2,5,FVRZ,FVRZ2,,Inter Club Zurigo 2,ja,,plan-only,5725072
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,2000778822,CCD Lautaro Chile,,700,plan,
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,2000778835,FC Turkuaz Zürich,,700,plan,
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,2000778837,NK Hajduk ZH,,700,plan,
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,2000778841,US Avellino Zurigo,,700,plan,
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,FC Engstringen 3,ja,,plan-only,2000778387
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,FC Altstetten 3,ja,,plan-only,5724404
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,BC Albisrieden 2,ja,,plan-only,2000778389
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,FC Wiedikon ZH 3,ja,,plan-only,98009915
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,FC Brasil Suisse 2,ja,,plan-only,2000778660
+5. Liga FVRZ Gruppe 3,5,FVRZ,FVRZ3,,FC Uitikon 2,ja,,plan-only,2000778383
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,2000778827,FC Glattal Dübendorf,,700,plan,
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Rafzerfeld 2,ja,,plan-only,2000778681
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Bülach 3,ja,,plan-only,5727263
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,Grasshopper Club Zürich 3,ja,,plan-only,1855
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Neumünster 2,ja,,plan-only,2000778676
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Oberglatt 2,ja,,plan-only,2000778678
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Embrach 3,ja,,plan-only,98049109
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Wallisellen 3,ja,,plan-only,98009919
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Kloten 2,ja,,plan-only,98008770
+5. Liga FVRZ Gruppe 4,5,FVRZ,FVRZ4,,FC Witikon 3,ja,,plan-only,98005742
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,2000778823,FC Augwil,,700,plan,
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,2000778825,FC Boca Zürich,,700,plan,
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,2000778830,FC Italia Zurigo,,700,plan,
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,2000778838,Racing Rämibühl,,700,plan,
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,2000778890,FC Bülach 4,,700,plan,
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,,SV Rümlang 3,ja,,plan-only,2000778396
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,,FC Oetwil-Geroldswil 3,ja,,plan-only,2000427147
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,,SC Wipkingen ZH 2,ja,,plan-only,2000778690
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,,FC Zürich-Affoltern 2,ja,,plan-only,98005843
+5. Liga FVRZ Gruppe 5,5,FVRZ,FVRZ5,,FC Effretikon 3,ja,,plan-only,5727278
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,2000778842,US Virtus Badolato,,700,plan,
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,2000778892,FC Herrliberg 4,,700,plan,
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Glattal Dübendorf 2,ja,,plan-only,
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Kempttal 3,ja,,plan-only,2000778672
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Volketswil 2,ja,,plan-only,98010038
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Gossau 3,ja,,plan-only,98009910
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Russikon 2,ja,,plan-only,2000778404
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Schwerzenbach 2,ja,,plan-only,2000778684
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Meilen 3,ja,,plan-only,2000778674
+5. Liga FVRZ Gruppe 6,5,FVRZ,FVRZ6,,FC Wald 3,ja,,plan-only,2000778274
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,2000778824,FC Blau-Weiss Erlenbach,,700,plan,
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,2000778833,FC Oberland United,,700,plan,
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Meilen 2,ja,,plan-only,2000778674
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Wald 2,ja,,plan-only,2000778274
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Herrliberg 3,ja,,plan-only,98009913
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Hinwil 2,ja,,plan-only,98035493
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Rüti 3,ja,,plan-only,98035328
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Oetwil am See 2,ja,,plan-only,2000778680
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Egg 2,ja,,plan-only,2000778665
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Männedorf 3,ja,,plan-only,2000778391
+5. Liga FVRZ Gruppe 7,5,FVRZ,FVRZ7,,FC Maur 2,ja,,plan-only,2000778405
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,2000778832,FC Kollbrunn-Rikon,,700,plan,
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,2000778834,FC Turbenthal,,700,plan,
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,2000778839,SC Hegi Winterthur,,700,plan,
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Kempttal 2,ja,,plan-only,2000778672
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Elgg 2,ja,,plan-only,2000778397
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Räterschen 2,ja,,plan-only,98010039
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,SC Winterthur United 2,ja,,plan-only,2000778689
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Wülflingen 2,ja,,plan-only,98005365
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Wiesendangen 3,ja,,plan-only,98002501
+5. Liga FVRZ Gruppe 8,5,FVRZ,FVRZ8,,FC Neftenbach 3,ja,,plan-only,98059569
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,2000778826,FC Dardanët Schaffhausen,,700,plan,
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Räterschen 3,ja,,plan-only,98010039
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,Cholfirst United 2,ja,,plan-only,2000778657
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Ellikon Marthalen 2,ja,,plan-only,2000778398
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Thayngen 2,ja,,plan-only,2000778399
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,Sporting Club Schaffhausen 2,ja,,plan-only,2000778401
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Stammheim 2,ja,,plan-only,2000778685
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Büsingen 2,ja,,plan-only,2000778663
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Stein am Rhein 2,ja,,plan-only,2000778686
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Neunkirch 2,ja,,plan-only,2000778677
+5. Liga FVRZ Gruppe 9,5,FVRZ,FVRZ9,,FC Ramsen 2,ja,,plan-only,2000778682
+5. Liga FTC Gruppe 1,5,FTC,FTC1,98008690,AP Campionese,,750,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,98009981,AC Canobbio,,1250,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,98010089,FC Porza,,1600,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000778783,AS Villa Luganese,,700,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000778784,Atletico Lugano,,700,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000778789,FC Rapid Bironico,,700,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000779018,FC Rapid Lugano 2,,700,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000779019,FC Stabio 2,,700,plan,
+5. Liga FTC Gruppe 1,5,FTC,FTC1,2000779020,AC Taverne 3,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,98035503,FC Bodio,,1400,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778779,AC Brissago,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778780,AC Codeborgo-Artore,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778781,AS Gnosca,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778782,AS Verzaschesi,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778785,FC Aquila,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778786,FC Aramaici-Suryoye,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778787,FC Camorino,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778788,FC Pedemonte,,700,plan,
+5. Liga FTC Gruppe 2,5,FTC,FTC2,2000778790,US Chironico,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778778,US Rue,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778985,FC Vuadens II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778986,FC Charmey II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778987,FC Riaz II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778988,FC Ursy III,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778989,FC Broc II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778990,FC Vuisternens/Mézières II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778991,FC La Sionge II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778992,FC Billens ll,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778993,FC La Combert II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778994,FC Farvagny/Ogoz III,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778995,FC Villaz/Villarimboud II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,2000778996,FC Siviriez II,,700,plan,
+5. Liga AFF Gruppe 1,5,AFF,AFF1,,FC Gumefens/Sorens (JunA),ja,,plan-only,98008697
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000778997,Haute-Sarine FC II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000778998,FC Sarine-Ouest III,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000778999,FC Schmitten II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779000,FC Central FR IIa,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779001,FC Granges-Paccot II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779002,FC Bösingen II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779003,FC Piamont II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779004,FC Kerzers III,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779005,FC Etoile-Sport II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779006,FC Ueberstorf III,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779007,FC Brünisried II,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,2000779008,FC Cressier III,,700,plan,
+5. Liga AFF Gruppe 2,5,AFF,AFF2,,FC Seisa 08 III,ja,,plan-only,98010097
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000778774,FC Dompierre,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000778775,FC Petite-Glâne,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000778776,FC Villarepos,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000778777,U.S.C.V.,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779009,ES Belfaux II,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779010,FC Montbrelloz II,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779011,FC Montagny II,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779012,FC Ressudens II,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779013,FC Wünnewil-Flamatt III,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,2000779014,FC Châtonnaye/Middes II,,700,plan,
+5. Liga AFF Gruppe 3,5,AFF,AFF3,,FC Central FR IIb,ja,,plan-only,2000064525
+5. Liga AFF Gruppe 3,5,AFF,AFF3,,FC Murten III,ja,,plan-only,98009991
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,2000778756,Club Atlético de Genève,,700,plan,
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,2000778757,FC Osas,,700,plan,
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,2000778758,FC Viseu-Genève,,700,plan,
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,2000778759,Olympique de Tambourine,,700,plan,
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,,FC Aïre-le-Lignon 3,ja,,plan-only,98010101
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,,FC Veyrier Sports 3,ja,,plan-only,98010102
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,,Sporting Futebol Clube 2,ja,,plan-only,2000778440
+5. Liga ACGF Gruppe 1,5,ACGF,ACGF1,,US Genève-Poste FC 2,ja,,plan-only,2000778488
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778951,FC Bevaix II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778952,FC Lusitanos II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778953,FC Espagnol NE II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778954,FC Le Locle III,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778955,FC United Milvignes II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778956,FC Etoile-Sporting II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778957,FC Béroche-Gorgier II,,700,plan,
+5. Liga ANF Gruppe 1,5,ANF,ANF1,2000778958,FC Le Communal Sport Le Locle II,,700,plan,
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,98010023,FC Saint-Sulpice,,1500,plan,
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Bussigny IIB,ja,,plan-only,2000778493
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Echandens II,ja,,plan-only,2000778471
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Crans III,ja,,plan-only,2000778289
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Bursins-Rolle-Perroy III,ja,,plan-only,98010117
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Ecublens IIIA,ja,,plan-only,98010119
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Tolochenaz III,ja,,plan-only,2000778507
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,CS Chavannes Epenex II,ja,,plan-only,2000778491
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Etoy II,ja,,plan-only,2000778497
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Prilly-Sports III,ja,,plan-only,98010026
+5. Liga ACVF Gruppe 1,5,ACVF,ACVF1,,FC Forward-Morges III,ja,,plan-only,98010024
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,98010032,FC Chile Sport,,1250,plan,
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,98010121,FC Roche,,1750,plan,
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,2000778760,CS Ollon,,700,plan,
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,2000778766,FC Kurde LS,,700,plan,
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,2000778904,FC Ecublens IIIB,ja,700,plan,
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,FC Concordia LS III,ja,,plan-only,98010033
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,FC Yvorne III,ja,,plan-only,2000778512
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,FC Bex II,ja,,plan-only,5723910
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,ES Malley IIB,ja,,plan-only,5723908
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,AF LUC-Dorigny II,ja,,plan-only,2000778470
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,CS La Tour-de-Peilz III,ja,,plan-only,98010118
+5. Liga ACVF Gruppe 2,5,ACVF,ACVF2,,Lausanne Nord III,ja,,plan-only,2000778460
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778762,FC Bercher,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778763,FC Bottens,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778764,FC Fey Sports,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778765,FC Froideville,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778767,FC Mont-Goulin,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778768,FC Suchy-Sports,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,2000778769,FC Villars-le-Terroir,,700,plan,
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,,FC Le Talent II,ja,,plan-only,2000778468
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,,FC Romanel II,ja,,plan-only,2000778504
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,,FC Poliez-Pittet II,ja,,plan-only,2000778472
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,,FC Nord Gros de Vaud II,ja,,plan-only,2000778502
+5. Liga ACVF Gruppe 3,5,ACVF,ACVF3,,FC Cugy,ja,,plan-only,2000471114
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,2000778761,FC Arnex,,700,plan,
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Jorat-Mézières II,ja,,plan-only,98010122
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Etoile-Broye III,ja,,plan-only,2000778466
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Thierrens III,ja,,plan-only,98010027
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Yvonand II,ja,,plan-only,2000778464
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Vallorbe-Ballaigues II,ja,,plan-only,98040201
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,AS Haute-Broye II,ja,,plan-only,2000778465
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Savigny-Forel II,ja,,plan-only,2000778292
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Baulmes II,ja,,plan-only,5723913
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Champagne Sports III,ja,,plan-only,5725057
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Azzurri Yverdon II,ja,,plan-only,2000778492
+5. Liga ACVF Gruppe 4,5,ACVF,ACVF4,,FC Sainte-Croix/La Sagne II,ja,,plan-only,2000778505
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Bussigny IIA,ja,,plan-only,2000778493
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,ES Malley IIA,ja,,plan-only,5723908
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,CS Ollon IB,ja,,plan-only,
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Villars-le-Terroir IB,ja,,plan-only,
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Mont-Goulin lB,ja,,plan-only,
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Arnex IB,ja,,plan-only,
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Iliria Payerne II,ja,,plan-only,2000778462
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Valmont II,ja,,plan-only,5725065
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Veyron-Venoge II,ja,,plan-only,2000778463
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Vallée de Joux II,ja,,plan-only,2000778510
+5. Liga ACVF Gruppe 5,5,ACVF,ACVF5,,FC Lutry III,ja,,plan-only,98010019
+5. Liga WFV Gruppe 1,5,WFV,WFV1,2000778871,FC Grône,,700,plan,
+5. Liga WFV Gruppe 1,5,WFV,WFV1,2000778873,FC Leukerbad,,700,plan,
+5. Liga WFV Gruppe 1,5,WFV,WFV1,2000779083,FC Sion,,700,plan,
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,FC Brig-Glis 3,ja,,plan-only,98010014
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,FC Granges 2,ja,,plan-only,137923
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,FC Chalais 2,ja,,plan-only,2000778474
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,FC Steg 2,ja,,plan-only,98010109
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,US Ayent-Arbaz Grimisuat 3,ja,,plan-only,2000778481
+5. Liga WFV Gruppe 1,5,WFV,WFV1,,FC Crans-Montana 3,ja,,plan-only,98010110
+5. Liga WFV Gruppe 2,5,WFV,WFV2,2000778870,FC Aproz,,700,plan,
+5. Liga WFV Gruppe 2,5,WFV,WFV2,2000778872,FC Isérables,,700,plan,
+5. Liga WFV Gruppe 2,5,WFV,WFV2,2000778874,FC Vouvry,,700,plan,
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Martigny-Sports 2,ja,,plan-only,137913
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Leytron 2,ja,,plan-only,2000778478
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Bagnes-Vollèges 2,ja,,plan-only,69003731
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Chamoson 2,ja,,plan-only,2000778746
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Troistorrents 2,ja,,plan-only,98010114
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Erde 2,ja,,plan-only,2000778747
+5. Liga WFV Gruppe 2,5,WFV,WFV2,,FC Vétroz 2,ja,,plan-only,98010013
+Super League,0,SFV,SL,1847,BSC Young Boys,,6400,manual,
+Super League,0,SFV,SL,1849,FC Basel 1893,,6400,manual,
+Super League,0,SFV,SL,1850,FC Lugano,,6000,manual,
+Super League,0,SFV,SL,1851,FC Luzern,,5850,manual,
+Super League,0,SFV,SL,1852,FC Sion,,5650,manual,
+Super League,0,SFV,SL,1853,FC St. Gallen 1879,,6000,manual,
+Super League,0,SFV,SL,1854,FC Zürich,,5900,manual,
+Super League,0,SFV,SL,1855,Grasshopper Club Zürich,,5500,manual,
+Super League,0,SFV,SL,1856,FC Lausanne-Sport,,5750,manual,
+Super League,0,SFV,SL,1858,Servette FC,,6100,manual,
+Super League,0,SFV,SL,514173,FC Thun,,5350,manual,
+Super League,0,SFV,SL,5720002,FC Vaduz,,5000,manual,
+Challenge League,0,SFV,CL,1848,FC Aarau,,5250,plan,
+Challenge League,0,SFV,CL,1857,Neuchâtel Xamax FCS,,4900,manual,
+Challenge League,0,SFV,CL,105611,SC Kriens IIII,,4200,plan,
+Challenge League,0,SFV,CL,105898,FC Yverdon Sport,,5200,manual,
+Challenge League,0,SFV,CL,106371,Etoile Carouge FC,,4500,manual,
+Challenge League,0,SFV,CL,130820,FC Wil 1900,,4700,ocr-cleaned,
+Challenge League,0,SFV,CL,137904,FC Stade Lausanne-Ouchy,,5200,manual,
+Challenge League,0,SFV,CL,137943,FC Rapperswil-Jona 1,,4250,plan,
+Challenge League,0,SFV,CL,1200101,FC Winterthur,,5450,manual,
+Challenge League,0,SFV,CL,2000778922,FC Stade Nyonnais,,1400,manual,
+Promotion League,0,SFV,PL,105613,FC Bulle,,3650,manual,
+Promotion League,0,SFV,PL,137917,FC Schaffhausen,,4650,manual,
+Promotion League,0,SFV,PL,137918,YF Juventus,,3600,ocr-cleaned,
+Promotion League,0,SFV,PL,137924,FC Biel-Bienne,,4000,manual,
+Promotion League,0,SFV,PL,137942,Kreuzlingen,,3300,ocr-cleaned,
+Promotion League,0,SFV,PL,1101431,AC Bellinzona,,4650,manual,
+Promotion League,0,SFV,PL,5723683,FC Basel 1893 U21,,2240,manual,
+Promotion League,0,SFV,PL,5725175,SC Cham V,,4150,plan,
+Promotion League,0,SFV,PL,5727277,SC Brühl St. Gallen,,4000,manual,
+Promotion League,0,SFV,PL,84152882,FC Amical Saint-Prex II,,3000,plan,
+Promotion League,0,SFV,PL,98000411,Breitenrain,,4150,ocr-cleaned,
+Promotion League,0,SFV,PL,98000654,FC Luzern U21,,2047,manual,
+Promotion League,0,SFV,PL,98000662,BSC Young Boys U21,,2240,manual,
+Promotion League,0,SFV,PL,98000664,FC Zürich U21,,2065,manual,
+Promotion League,0,SFV,PL,98003437,Bavois,,3750,ocr-cleaned,
+Promotion League,0,SFV,PL,98010085,Paradiso,,3850,ocr-cleaned,
+Promotion League,0,SFV,PL,98010104,FC Grand-Saconnex,,3400,manual,
+Promotion League,0,SFV,PL,2000059791,FC Lugano U21,,2100,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137903,CS Chênois 2,,3200,plan,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137905,Vevey-Sports II,,3600,plan,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137906,Meyrin,,3400,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137908,Naters Oberwallis,,3550,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137909,FC La Chaux-de-Fonds,,3450,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137910,Lancy,,3300,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,137911,Echallens Region,,3550,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,5723700,Lausanne-Sport U21,,2012,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,5725063,Stade-Payerne,,2750,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98000660,FC Sion U21,,1977,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98004504,Monthey,,3300,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98005653,FC Portalban/Gletterens II,,3000,plan,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98008376,Servette FC U21,,2135,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98010008,FC Coffrane,,3350,manual,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,98040199,Prishtina Bern,,3100,ocr-cleaned,
+1. Liga Classic Gruppe 1,0,SFV,L1G1,2000294754,USI Azzurri 2,,2600,plan,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,105612,Delemont,,3900,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,106190,FC Solothurn,,3800,manual,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,137922,Münsingen,,3550,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,137925,Wohlen,,3800,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,137932,FC Schötz III,,3300,plan,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,137934,Zug 94 III,,3100,plan,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,5723564,Courtetelle,,3250,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,5724409,SC Buochs III,,3000,plan,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,5724876,Langenthal,,3350,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,5725074,Muttenz,,3050,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,98000117,Bassecourt,,3100,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,98000289,FC Black Stars Basel,,3600,manual,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,98000666,Grasshopper Club Zürich U21,,1925,manual,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,98003433,FC Thun U21,,1872,manual,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,98042421,Muri-Gümligen,,2900,ocr-cleaned,
+1. Liga Classic Gruppe 2,0,SFV,L1G2,2000779023,FC Concordia Basel,,1400,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,1210,Eschen/Mauren,,3650,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,106447,Gossau SG,,3450,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,137897,FC Baden,,4300,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,137937,FC Mendrisio,,3250,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,137938,FC Tuggen,,3800,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,137939,Freienbach,,3050,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,137941,Widnau,,2750,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,1101921,FC Locarno,,3150,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98000450,Dietikon,,3050,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98000668,FC Winterthur U21,,1907,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98000670,FC St. Gallen 1879 U21,,2100,manual,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98005828,Thalwil,,2750,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98005836,Kosova,,3450,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98008799,AC Taverne 2,,3250,plan,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,98008808,FC Wettswil-Bonstetten,,3550,ocr-cleaned,
+1. Liga Classic Gruppe 3,0,SFV,L1G3,2000064936,AC Collina d'Oro,,2700,manual,
+2. Liga Interregional Gruppe 1,0,SFV,I1,137913,FC Martigny-Sports,,3200,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5725052,FC Sierre,,2500,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5725053,Signal FC Bernex-Confignon 2,,2600,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5725722,FC Stade Lausanne-Ouchy II,,1820,manual,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5726212,Urania Genève Sport,,2800,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5727144,Pully Football II,,2900,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5727241,FC Collex-Bossy,,2700,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,5727242,FC Saviese,,2250,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,98005081,US Terre Sainte II,,3000,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,98005751,FC Vernier,,2500,ocr-cleaned,
+2. Liga Interregional Gruppe 1,0,SFV,I1,98010033,FC Concordia LS II,,2750,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,98010102,FC Veyrier Sports 2,,2600,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,2000551549,Racing Club Lausanne II,,2500,plan,
+2. Liga Interregional Gruppe 1,0,SFV,I1,2000551552,FC Vignoble II,,2500,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,5724406,FC Grenchen15,,2700,ocr-cleaned,
+2. Liga Interregional Gruppe 2,0,SFV,I2,5725057,FC Champagne Sports II,,2400,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,5725058,SC Düdingen IIIa,,3000,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,5727248,CS Romontois II,,2700,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,5727249,FC Farvagny/Ogoz II,,2600,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,98008697,FC Gumefens/Sorens II,,2400,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,98008789,FC Bôle II,,2400,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,98010007,FC Saint-Blaise II,,2500,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,2000027397,FC Ajoie-Monterri,,2800,ocr-cleaned,
+2. Liga Interregional Gruppe 2,0,SFV,I2,2000064916,Besa Biel/Bienne,,2700,ocr-cleaned,
+2. Liga Interregional Gruppe 2,0,SFV,I2,2000376048,FC Bosna Neuchâtel II,,2750,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,2000471114,FC Cugy-Montet-Aumont-Murist II,,2500,plan,
+2. Liga Interregional Gruppe 2,0,SFV,I2,2000545369,Haute-Ajoie,,2750,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,5725060,FC Köniz,,3700,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,5725071,SC Dornach,,2900,plan,
+2. Liga Interregional Gruppe 3,0,SFV,I3,5727245,FC Bern 1894,,2400,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,69002643,BSC Old Boys,,3550,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98002353,FC Liestal,,2550,plan,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98008782,FC Allschwil,,2400,plan,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98009922,FC Rothrist,,2750,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98009933,FC Kirchberg 2,,2400,plan,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98009951,SC Binningen,,2800,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,98048897,FC Klingnau,,2400,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,2000170183,Zürich City,,3000,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,2000471266,AS Italiana,,2500,ocr-cleaned,
+2. Liga Interregional Gruppe 3,0,SFV,I3,2000471302,VfR Kleinhüningen,,2750,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,137933,FC Sursee,,2700,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,137936,FC Chiasso,,3300,manual,
+2. Liga Interregional Gruppe 4,0,SFV,I4,5724946,FC Red Star Zürich,,3150,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,5727252,FC Malcantone,,2750,manual,
+2. Liga Interregional Gruppe 4,0,SFV,I4,5727256,SC Goldau III,,3000,plan,
+2. Liga Interregional Gruppe 4,0,SFV,I4,5727279,FC Uster,,2650,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,69005060,SV Höngg,,3250,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,98001978,FC Ibach IV,,2400,plan,
+2. Liga Interregional Gruppe 4,0,SFV,I4,98006028,SC Emmen III,,2500,plan,
+2. Liga Interregional Gruppe 4,0,SFV,I4,98010504,FC Rotkreuz,,3100,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,98048895,FC Gambarogno-Contone,,2500,manual,
+2. Liga Interregional Gruppe 4,0,SFV,I4,98048899,FC Lachen/Altendorf,,2850,ocr-cleaned,
+2. Liga Interregional Gruppe 4,0,SFV,I4,2000427147,FC Oetwil-Geroldswil,,2900,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,1206,Balzers,,4000,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,137940,FC Rorschach-Goldach 17 3b,,2100,plan,
+2. Liga Interregional Gruppe 5,0,SFV,I5,5622951,FC Ruggell,,2250,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,5723562,FC Frauenfeld,,2600,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,5724407,SV Schaffhausen 3,,2600,plan,
+2. Liga Interregional Gruppe 5,0,SFV,I5,5725176,FC Seefeld ZH,,2500,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98000628,FC Linth 04,,3100,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98000956,FC Stäfa,,2000,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98003819,FC Altstätten 3,,2250,plan,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98005738,FC Seuzach,,2500,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98005908,FC Schaffhausen II,,1627,manual,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98009972,FC Uzwil 4,,3050,plan,
+2. Liga Interregional Gruppe 5,0,SFV,I5,98009973,FC Weesen,,2750,ocr-cleaned,
+2. Liga Interregional Gruppe 5,0,SFV,I5,2000112087,Dardania St. Gallen,,2500,ocr-cleaned,

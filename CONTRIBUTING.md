@@ -1,0 +1,8 @@
+# Contributing
+
+- Open an issue or pull request with the club, league and source of the correction.
+- Changes to the `.fmf` must be made in the FM27 pre-game editor. Before sending a new file, run "Regeln überprüfen" (must be valid)
+  and the season-start test, then reload the saved file; never save after the test (see `docs/NOTES.md`).
+- Keep `data/*.csv` and `INDEX.md` in sync: edit the sources, then run `tools/make_index.py`.
+- Real player data: use only information from public sources and do not add private personal data (birth dates, addresses) of amateur players.
+- Language: documentation and code in English.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FM27 Swiss pyramid 2026/27 – club and player index</title>
+<style>
+body{font:15px system-ui,sans-serif;margin:1rem auto;max-width:1100px;padding:0 1rem;color:#222}
+input,select{font:inherit;padding:.4rem;margin:.2rem .2rem .2rem 0}input{width:22rem;max-width:100%}
+table{border-collapse:collapse;width:100%;margin-top:.6rem}th,td{border-bottom:1px solid #ddd;padding:.25rem .5rem;text-align:left}
+th{cursor:pointer;background:#f4f4f4;position:sticky;top:0}.n{color:#666}
+</style></head><body>
+<h1>FM27 Swiss pyramid 2026/27</h1>
+<p>Search all clubs and added players without the editor. Player values (position, CA/PA) are estimates; names and clubs come from the SFV scorer lists.</p>
+<input id="q" placeholder="Search club, player or league…" autofocus>
+<select id="t"><option value="c">Clubs</option><option value="p">Players</option></select>
+<select id="l"><option value="">All leagues</option></select>
+<span class="n" id="cnt"></span>
+<table><thead id="h"></thead><tbody id="b"></tbody></table>
+<script>
+const D=__DATA__;
+const $=id=>document.getElementById(id);
+const leagues=[...new Set(D.clubs.map(c=>c[0]))];
+leagues.forEach(l=>{const o=document.createElement('option');o.value=o.textContent=l;$('l').appendChild(o)});
+let sortCol=-1,asc=true;
+const cols={c:['League','Club','ID','Reputation','Reserve'],p:['Player','Club','League','Pos','CA','PA','Goals 25/26']};
+function render(){
+  const t=$('t').value,q=$('q').value.toLowerCase(),l=$('l').value;
+  const li=t==='c'?0:2;
+  let rows=(t==='c'?D.clubs:D.players).filter(r=>(!l||r[li]===l)&&(!q||r.join(' ').toLowerCase().includes(q)));
+  if(sortCol>=0)rows=rows.slice().sort((a,b)=>{const x=a[sortCol],y=b[sortCol];const n=!isNaN(x)&&!isNaN(y)&&x!==''&&y!=='';return(n?x-y:String(x).localeCompare(y))*(asc?1:-1)});
+  $('cnt').textContent=rows.length+' rows';
+  $('h').innerHTML='<tr>'+cols[t].map((c,i)=>'<th data-i="'+i+'">'+c+'</th>').join('')+'</tr>';
+  $('b').innerHTML=rows.slice(0,1500).map(r=>'<tr>'+r.map(v=>'<td>'+String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</td>').join('')+'</tr>').join('');
+  document.querySelectorAll('th').forEach(h=>h.onclick=()=>{const i=+h.dataset.i;asc=sortCol===i?!asc:true;sortCol=i;render()});
+}
+['q','t','l'].forEach(i=>$(i).oninput=()=>{if(i==='t')sortCol=-1;render()});
+render();
+</script></body></html>
