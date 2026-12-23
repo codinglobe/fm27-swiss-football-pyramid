@@ -9,13 +9,13 @@ that the community can extend (real squads, stadiums, club data, corrections).
 > wrong or missing clubs, wrong group assignments, mistakes in names, stadiums or promotion rules, and invented player values. Please check
 > what matters to you and report problems via GitHub issues.
 
-- **Download:** `SFV_Schweiz_2026-27_v1.0.fmf` (latest release / this repository)
+- **Download:** [latest release](../../releases/latest) (the `.fmf` file is attached to every release; the copy in the repository root is always the newest version)
 - **Browse without the editor:** [searchable index](https://codinglobe.github.io/fm27-swiss-football-pyramid/) · [INDEX.md](INDEX.md) · [league overview](docs/LEAGUES.md)
 - **Feedback, wishes, corrections:** use the GitHub [issues](../../issues); pull requests are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Quick start
 
-1. Copy `SFV_Schweiz_2026-27_v1.0.fmf` to `Documents/Sports Interactive/Football Manager 27/editor data/`.
+1. Download the `.fmf` from the [latest release](../../releases/latest) and copy it to `Documents/Sports Interactive/Football Manager 27/editor data/`.
 2. Start the FM27 pre-game editor, open the file and (optionally) run *Regeln überprüfen* – it reports "valid".
 3. In the game, pick the file in the editor-data list when starting a new save and activate the Swiss leagues.
 

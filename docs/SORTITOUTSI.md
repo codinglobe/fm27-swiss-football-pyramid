@@ -25,4 +25,4 @@ Searchable club and player index, source data, issues and wishes: https://github
 
 **Tags:** switzerland, swiss, super league, challenge league, promotion league, regional leagues, lower leagues, editor data, database
 
-**Files:** SFV_Schweiz_2026-27_v1.0.fmf (or the newest version from GitHub)
+**Files:** SFV_Schweiz_2026-27_v1.0.fmf (or the newest version from the GitHub releases page: https://github.com/codinglobe/fm27-swiss-football-pyramid/releases/latest)
