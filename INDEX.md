@@ -1,5 +1,7 @@
 # Index: leagues, clubs and players
 
+> Created with AI assistance (Claude by Anthropic); may contain errors. Please report problems as GitHub issues.
+
 Generated from `data/clubs.csv` and `data/players.csv`. `*` = reserve team (second/third team of a club, per build plan); `ID` = editor database ID (empty if the club was not visible in the scrape). Reputation = "Ansehen" (0-10000).
 
 ## Contents

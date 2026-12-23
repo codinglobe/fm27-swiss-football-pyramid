@@ -4,6 +4,11 @@ An editor file for the Football Manager 27 pre-game editor that rebuilds the Swi
 SFV: Super League down to the regional 5. Liga, all regional associations, reserve teams and the cups. It is meant as a base
 that the community can extend (real squads, stadiums, club data, corrections).
 
+> **Made with AI.** This file, the index and the documentation were created with the help of Claude (Anthropic) by driving the FM27 editor
+> and processing public data. It was checked (editor rules check, season-start test, scrapes, duplicate hunts), but it **can contain errors**:
+> wrong or missing clubs, wrong group assignments, mistakes in names, stadiums or promotion rules, and invented player values. Please check
+> what matters to you and report problems via GitHub issues.
+
 - **Download:** `SFV_Schweiz_2026-27_v1.0.fmf` (latest release / this repository)
 - **Browse without the editor:** [searchable index](https://codinglobe.github.io/fm27-swiss-football-pyramid/) · [INDEX.md](INDEX.md) · [league overview](docs/LEAGUES.md)
 - **Feedback, wishes, corrections:** use the GitHub [issues](../../issues); pull requests are welcome (see [CONTRIBUTING.md](CONTRIBUTING.md)).
@@ -114,6 +119,7 @@ SFV active leagues and cups 2026/27 and SFV *Modalitäten* (promotion/relegation
 
 ## Disclaimer and license
 
+Created with AI assistance (Claude by Anthropic); may contain errors, provided as is without warranty.
 Unofficial fan project, not affiliated with the SFV or Sports Interactive. Football Manager is a trademark of Sports Interactive.
 Player names come from public league scorer lists; all attributes are invented estimates, not statements about real people.
 Licensed under MIT (see `LICENSE`) for the tools and the data compiled here; the `.fmf` is an editor add-on for the game.

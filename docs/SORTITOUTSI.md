@@ -11,6 +11,8 @@ Rebuilds the Swiss football pyramid for 2026/27 as published by the SFV: Super L
 plus reserve teams and 38 cups. About 820 missing clubs were created as new clubs without squad; stadiums from europlan-online.de where available.
 309 players (top scorers of the new clubs) were added with estimated position and ability; names and clubs are real, the rest is estimated.
 
+**Note:** this add-on was created with the help of AI (Claude by Anthropic). It has been checked with the editor's rules check and a season-start test, but it can contain errors (clubs, groups, names, stadiums, rules); the player values are estimates. Please report problems on GitHub.
+
 Promotion and relegation places per group follow the SFV Modalitäten. Not modelled: the Super League / Challenge League barrage; the
 1. Liga promotion play-off has 6 instead of 8 clubs.
 

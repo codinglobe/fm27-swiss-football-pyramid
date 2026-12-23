@@ -1,5 +1,7 @@
 # How the file was built
 
+The file, the index and the documentation were produced with AI assistance (Claude by Anthropic) working inside the FM27 editor and on public data, with a human giving the requirements and reviewing results. Errors are possible.
+
 This page explains where the data comes from and how it ended up in the editor file, so that others can check it and continue the work.
 
 ## 1. Sources

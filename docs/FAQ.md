@@ -15,3 +15,5 @@
 **Where can I report a mistake?** GitHub issues. Please include the editor ID and a source.
 
 **Can I use the data in my own project?** Yes, MIT license; please keep the credits and mention the SFV/footstats/europlan sources.
+
+**Was this made by hand?** No. It was created with the help of AI (Claude by Anthropic), checked with the editor's tools and scripts, and can contain errors. That is why reports and corrections are important.

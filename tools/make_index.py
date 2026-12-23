@@ -32,7 +32,7 @@ for r in clubs:
     PRSTR[k] = ('%s up, %s down' % tuple(pr)) if pr else 'no group-specific value (parent rules apply)'
 PRSTR.update({'Super League': '12th down, 11th plays a barrage against the 2nd of the Challenge League (barrage not modelled)',
               'Challenge League': '1 up (barrage not modelled), 1 down', 'Promotion League': '1 up, 2 down'})
-out = ['# Index: leagues, clubs and players', '',
+out = ['# Index: leagues, clubs and players', '', '> Created with AI assistance (Claude by Anthropic); may contain errors. Please report problems as GitHub issues.', '',
        'Generated from `data/clubs.csv` and `data/players.csv`. `*` = reserve team (second/third team of a club, per build plan); '
        '`ID` = editor database ID (empty if the club was not visible in the scrape). Reputation = "Ansehen" (0-10000).', '',
        '## Contents', '']
