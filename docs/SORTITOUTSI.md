@@ -20,7 +20,7 @@ Rebuilds the Swiss football pyramid for 2026/27 as published by the SFV, from th
 - 309 players for new clubs (real name and club from the 2025/26 scorer lists, estimated position and ability)
 - Promotion/relegation places per group from the SFV Modalitäten
 
-**Not modelled:** the Super League / Challenge League barrage; the 1. Liga promotion play-off has 6 instead of 8 clubs (editor limit).
+**Not modelled:** which exact clubs enter each regional cup (cups take N teams per league group, the game picks them; rules exist for 20 of 38 cup records); the Super League / Challenge League barrage; the 1. Liga promotion play-off has 6 instead of 8 clubs (editor limit).
 
 **Installation:** copy the .fmf file to `Documents/Sports Interactive/Football Manager 27/editor data/` and select it when starting a new game.
 

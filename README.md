@@ -89,6 +89,10 @@ means the entry comes from the build plan only (reserve lists); `ocr-cleaned` na
 
 ## Known limits
 
+- **Cup participants are not pinned to clubs.** A cup is defined by rules of the form "take N teams from league group X" (the editor cannot
+  name individual clubs). The game decides at season start which N teams of each group enter, so the field matches the real cup in
+  size and level mix, but not club by club. Example: FC Deitingen's 3. Liga first team can miss the Solothurner Cup while its 4. Liga
+  second team gets in. Rules exist for 20 of the 38 cup records; the others are only empty shells.
 - The Super League / Challenge League barrage and the full 1. Liga play-off cannot be modelled (see above).
 - Club short names were not unified; the editor has no filter for them.
 - The index was built from editor screenshots (OCR) and the build plans, not by decoding the `.fmf`; a few reserve entries have no ID.

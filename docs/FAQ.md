@@ -17,3 +17,5 @@
 **Can I use the data in my own project?** Yes, MIT license; please keep the credits and mention the SFV/footstats/europlan sources.
 
 **Was this made by hand?** No. It was created with the help of AI (Claude by Anthropic), checked with the editor's tools and scripts, and can contain errors. That is why reports and corrections are important.
+
+**Why is club X (not) in its regional cup?** Cups only say "N teams from league group Y"; the game chooses which. Real draws cannot be copied club by club with the editor rules, and a reserve team can get in instead of its first team (e.g. FC Deitingen in the Solothurner Cup). Please report such cases as issues so we can look for a better rule.
