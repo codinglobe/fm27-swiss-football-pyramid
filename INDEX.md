@@ -717,7 +717,7 @@ Ostschweizer Fussballverband, 12 teams. Promotion/relegation: no group-specific 
 | FC Bazenheid | 98002186 | 2700 | Stadion Ifang |  |  |
 | FC Bütschwil | 98010077 | 2200 | Stadion Breite Bütschwil |  |  |
 | FC Henau | 2000778268 | 1800 | Sportanlage Rüti Henau | new club | Noah Studer Yanic (ST, 40/45); Dario Regazzoni (ST, 35/48); Miguel Barrasa (ST, 32/37); Noah Scheiwiller (AMC, 32/37); Andrin Lenz (AMR, 30/35) |
-| FC Romanshorn | 2000778269 | 1800 | Sportanlage Weitenzelg | new club | Yannick Stacher (ST, 36/41); Andrin Moser (AMC, 34/39); Yannick Mannhart (ST, 32/37); Jesus Da Silva Pereira Flavio (AMR, 29/34); Yannick Mannhart (ST, 28/33) |
+| FC Romanshorn | 2000778269 | 1800 | Sportanlage Weitenzelg | new club | Yannick Stacher (ST, 36/41); Andrin Moser (AMC, 34/39); Yannick Mannhart (ST, 32/37); Jesus Da Silva Pereira Flavio (AMR, 29/34) |
 | FC Tobel-Affeltrangen 1946 | 2000778267 | 1800 | Sportplatz Breite Tobel | new club | David Obrist (ST, 32/37); Jeremy Egger (ST, 32/37); Niels Flück (AMR, 32/45) |
 | FC Tägerwilen | 98009971 | 2500 | Stadion Tägermoos |  |  |
 | FC Wil 1900 II | 98003428 | 1645 | Sportpark Bergholz |  |  |

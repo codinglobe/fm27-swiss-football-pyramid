@@ -9,7 +9,7 @@
 Rebuilds the Swiss football pyramid for 2026/27 as published by the SFV: Super League, Challenge League, Promotion League,
 1. Liga Classic (3 groups), 2. Liga Interregional (5 groups) and the regional 2.–5. Liga of all 13 associations (181 groups, about 2,200 teams),
 plus reserve teams and 38 cups. About 820 missing clubs were created as new clubs without squad; stadiums from europlan-online.de where available.
-310 players (top scorers of the new clubs) were added with estimated position and ability; names and clubs are real, the rest is estimated.
+309 players (top scorers of the new clubs) were added with estimated position and ability; names and clubs are real, the rest is estimated.
 
 Promotion and relegation places per group follow the SFV Modalitäten. Not modelled: the Super League / Challenge League barrage; the
 1. Liga promotion play-off has 6 instead of 8 clubs.

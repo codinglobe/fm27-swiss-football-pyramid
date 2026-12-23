@@ -6,3 +6,5 @@
 - Keep `data/*.csv` and `INDEX.md` in sync: edit the sources, then run `tools/make_index.py`.
 - Real player data: use only information from public sources and do not add private personal data (birth dates, addresses) of amateur players.
 - Language: documentation and code in English.
+
+See `docs/HOW_TO_HELP.md` for step-by-step instructions and `docs/ROADMAP.md` for open topics. Run `python3 tools/validate.py` before sending data changes.

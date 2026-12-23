@@ -37,7 +37,7 @@ that the community can extend (real squads, stadiums, club data, corrections).
   reserve records). In `INDEX.md` they are marked "reserve team of …".
 - **Associations:** AFV, AFF, ANF, ACGF, ACVF, FTC, FVBJ, FVNWS, FVRZ, IFV, OFV, SOFV, WFV (full names in `INDEX.md`).
 - **Cups:** 38 cup records (regional and national, men and women; rules for 20 of them).
-- **Players:** 310 added players, see below.
+- **Players:** 309 added players, see below.
 
 ## Promotion and relegation
 
@@ -54,7 +54,7 @@ Per-group promotion/relegation places for all regional groups come from the SFV 
 
 ## Players
 
-310 players for the new clubs without a squad: the top 3 scorers of each new 2. Liga club and the top 2 of each new 3. Liga club
+309 players for the new clubs without a squad: the top 3 scorers of each new 2. Liga club and the top 2 of each new 3. Liga club
 (133 clubs), taken from the 2025/26 scorer lists. These are **not full squads**.
 
 - Real: name and club.
@@ -89,6 +89,14 @@ means the entry comes from the build plan only (reserve lists); `ocr-cleaned` na
 - The index was built from editor screenshots (OCR) and the build plans, not by decoding the `.fmf`; a few reserve entries have no ID.
 - Several 5. Liga groups have 8–11 teams because the SFV lists them that way; the engine fills nothing up.
 
+## More documentation
+
+- [How it was built](docs/HOW_IT_WAS_BUILT.md) – sources, rules, method, checks
+- [How to help](docs/HOW_TO_HELP.md) – step by step for non-programmers and editor users
+- [Help wanted](docs/ROADMAP.md) · [FAQ](docs/FAQ.md) · [Glossary](docs/GLOSSARY.md)
+- [Data quality report](docs/DATA_QUALITY.md) – automatic checks and known gaps (`python3 tools/validate.py`)
+- [Editor notes](docs/NOTES.md)
+
 ## Ideas for the community
 
 Real squads for the new clubs, better CA/PA and positions, club histories and logos, women's league data, stadium capacities, kits, and
@@ -98,6 +106,11 @@ checks of the 2026/27 SFV lists once the season starts.
 
 SFV active leagues and cups 2026/27 and SFV *Modalitäten* (promotion/relegation), footstats.ch (team lists), europlan-online.de
 (stadiums), SFV scorer lists 2025/26 (player names).
+
+## Versions
+
+- **1.0.1** – removed a duplicate player (Yannick Mannhart, FC Romanshorn) and a duplicate club in 5. Liga IFV Gruppe 1.
+- **1.0** – first release.
 
 ## Disclaimer and license
 
