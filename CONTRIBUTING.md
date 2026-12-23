@@ -11,4 +11,4 @@ See `docs/HOW_TO_HELP.md` for step-by-step instructions and `docs/ROADMAP.md` fo
 
 ## Releases
 
-Every new version of the `.fmf` gets its own GitHub release (tag `vX.Y.Z`) with the file attached, so the newest version is always the latest release. Maintainers: update the version list in the README, then `gh release create vX.Y.Z SFV_Schweiz_2026-27_v1.0.fmf --title vX.Y.Z --notes "..."`.
+Every new version of the `.fmf` gets its own GitHub release (tag `vX.Y.Z`) with the file attached, so the newest version is always the latest release. Maintainers: update the version list in the README, then `cp SFV_Schweiz_2026-27.fmf SFV_Schweiz_2026-27_vX.Y.Z.fmf; gh release create vX.Y.Z SFV_Schweiz_2026-27_vX.Y.Z.fmf --title vX.Y.Z --notes "..."`.

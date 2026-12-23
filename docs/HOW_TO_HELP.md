@@ -27,7 +27,7 @@ Datenbank → Vereine: stadium (Stadion), reputation (Ansehen), colours, foundin
 
 ## D. Send a new `.fmf`
 
-1. Start from the latest `SFV_Schweiz_2026-27_v1.0.fmf`.
+1. Start from the latest `SFV_Schweiz_2026-27.fmf`.
 2. Make your changes in the editor, run *Regeln überprüfen* (must be valid).
 3. Optional but valuable: run *Wettbewerbe überprüfen → Neuen Test erstellen + Gehe zum Tag* for season 2026/27 and check for errors. **Do not save after
    that test**; reload your saved file instead.

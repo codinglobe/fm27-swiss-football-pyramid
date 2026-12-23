@@ -114,7 +114,7 @@ SFV active leagues and cups 2026/27 and SFV *Modalitäten* (promotion/relegation
 
 ## Versions
 
-- **1.0.1** – removed a duplicate player (Yannick Mannhart, FC Romanshorn) and a duplicate club in 5. Liga IFV Gruppe 1.
+- **1.0.1** (current) – removed a duplicate player (Yannick Mannhart, FC Romanshorn) and a duplicate club in 5. Liga IFV Gruppe 1.
 - **1.0** – first release.
 
 ## Disclaimer and license
