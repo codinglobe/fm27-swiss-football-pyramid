@@ -173,7 +173,7 @@
 | 5. Liga FVRZ Gruppe 7 | 11 | 1 | 0 |
 | 5. Liga FVRZ Gruppe 8 | 10 | 1 | 0 |
 | 5. Liga FVRZ Gruppe 9 | 11 | 1 | 0 |
-| 5. Liga IFV Gruppe 1 | 11 | 1 | 0 |
+| 5. Liga IFV Gruppe 1 | 10 | 1 | 0 |
 | 5. Liga IFV Gruppe 2 | 10 | 2 | 0 |
 | 5. Liga IFV Gruppe 3 | 9 | 2 | 0 |
 | 5. Liga IFV Gruppe 4 | 10 | 2 | 0 |

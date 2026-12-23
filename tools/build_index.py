@@ -52,6 +52,7 @@ for lv, f in ((3, 'plan3.tsv'), (4, 'plan4.tsv'), (5, 'plan5.tsv')):
         if len(p) >= 4:
             plan_names.setdefault((lv + 0, p[0]), []).append((p[1], p[3], p[2]))
 
+CUT = re.compile(r'\s+(?:Stadion|Stade|Stades|Sportanlage|Sportanlagen|Sportplatz|Sportpark|Sportzentrum|Centre|Centro|Campo|Terrain|Arena|Gemeindesportplatz|Lintharena|Chrummen|Buchlern|Neudorf|Wartegg|Schützenmatte|Dornau|Werd|Peterswinkel|Spiegelfeld|Gründenmoos|Rankhof|Stampfi)\b')
 rx = re.compile(r'^(@?)(\d{3,10})\s+(.+?)\s+Schweiz\s+(\d+)\s+(-?[\d,\.]+)\s*\(?6?€?\)?')
 def load(gid):
     for d in ('s26/ed5', 's26/ed4', 's26/ed'):
@@ -64,6 +65,7 @@ def stad(rest, name):
     s = rest[len(name):].strip() if rest.startswith(name) else ''
     return s
 
+STAD = {}
 rows = []
 def norm(x):
     return re.sub(r'[^a-z0-9]', '', x.lower())
@@ -89,6 +91,8 @@ for gid, (lv, code) in sorted(groups.items(), key=lambda x: x[0]):
             if r >= 0.8:
                 nm = best[0]
         src = 'plan' if nm else 'ocr'
+        _sn = (nm or '')
+        STAD[(cid, code)] = (rest[len(_sn):].strip() if _sn and rest.lower().startswith(_sn.lower()) else (rest[CUT.search(rest).start():].strip() if CUT.search(rest) else '')).replace('_', ' ').strip(' ...')
         rows.append(dict(liga=label, stufe=lv, verband=assoc, gruppe=code, id=cid, verein=nm or rest,
                          reserve='ja' if any(norm(c[0]) == norm(nm or '') and c[1] == 'res' for c in cand) else '', ansehen=rep, name_quelle=src))
         used.add(norm(nm or rest))
@@ -130,7 +134,8 @@ for k in {(r['stufe'], r['gruppe']) for r in rows}:
 rows = [r for r in rows if id(r) not in drop]
 # the women's club was moved out of 4. Liga AFV Gruppe 1 after the first scrape
 rows = [r for r in rows if not (r['verein'].startswith('Aarau Frauen'))]
-CUT = re.compile(r'\s+(?:Stadion|Stade|Stades|Sportanlage|Sportanlagen|Sportplatz|Sportpark|Sportzentrum|Centre|Centro|Campo|Terrain|Arena|Gemeindesportplatz|Lintharena|Chrummen|Buchlern|Neudorf|Wartegg|Schützenmatte|Dornau|Werd|Peterswinkel|Spiegelfeld|Gründenmoos|Rankhof|Stampfi)\b')
+# stray generated club removed from 5. Liga IFV Gruppe 1 in v1.0q (duplicate of the reserve generated for 4. Liga IFV Gruppe 1)
+rows = [r for r in rows if r['id'] != '2000779096']
 MAN = {'SC Obergeissens...': 'SC Obergeissenstein', 'FC Perlen-Buchr...': 'FC Perlen-Buchrain', 'FC Martigny-Spo...': 'FC Martigny-Sports',
        'Urania Geneve Sp...': 'Urania Genève Sport', 'FC Lachen/Alten...': 'FC Lachen/Altendorf', 'Dardania St. Gall...': 'Dardania St. Gallen',
        'Wettswil-Bonstet...': 'FC Wettswil-Bonstetten', 'Wil Sportpark Bergholz': 'FC Wil 1900', 'Cham 4c Stadion Eizmoos': 'SC Cham IV',
@@ -164,10 +169,16 @@ for r in rows:
         r['verein'] = v
         r['name_quelle'] = 'ocr-cleaned'
 for r in rows:
+    r['stadion'] = STAD.get((r['id'], r['gruppe']), '')
+for r in rows:
+    r.setdefault('parent_id', '')
+    r['neu'] = 'ja' if r['id'].isdigit() and int(r['id']) >= 2000778200 and not r['reserve'] else ''
+    r['parent'] = names.get(r['parent_id'], '') if r['parent_id'] else ''
+for r in rows:
     r['gruppe'] = r['gruppe'].replace('FFV', 'AFF')
     r.setdefault('parent_id', '')
 with open(OUT + 'clubs.csv', 'w', newline='', encoding='utf-8') as f:
-    w = csv.DictWriter(f, fieldnames=['liga','stufe','verband','gruppe','id','verein','reserve','ansehen','name_quelle','parent_id'])
+    w = csv.DictWriter(f, fieldnames=['liga','stufe','verband','gruppe','id','verein','reserve','parent','parent_id','ansehen','stadion','neu','name_quelle'])
     w.writeheader()
     w.writerows(rows)
 print('clubs', len(rows), 'ocr-names', sum(r['name_quelle'] == 'ocr' for r in rows))

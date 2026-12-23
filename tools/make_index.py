@@ -7,6 +7,13 @@ by_club = collections.defaultdict(list)
 for p in players:
     by_club[p['verein_id']].append(p)
 
+ASSOC = {'SFV': 'Schweizerischer Fussballverband', 'AFV': 'Aargauischer Fussballverband', 'AFF': 'Association Fribourgeoise de Football',
+         'ANF': 'Association Neuchâteloise de Football', 'ACGF': 'Association Cantonale Genevoise de Football',
+         'ACVF': 'Association Cantonale Vaudoise de Football', 'FTC': 'Federazione Ticinese di Calcio',
+         'FVBJ': 'Fussballverband Bern/Jura', 'FVNWS': 'Fussballverband Nordwestschweiz', 'FVRZ': 'Fussballverband Region Zürich',
+         'IFV': 'Innerschweizerischer Fussballverband', 'OFV': 'Ostschweizer Fussballverband', 'SOFV': 'Solothurner Fussballverband',
+         'WFV': 'Walliser Fussballverband'}
+PRSTR = {}
 ORDER = ['Super League', 'Challenge League', 'Promotion League']
 def lkey(r):
     return (int(r['stufe']) if r['stufe'] != '0' else -1, r['liga'])
@@ -16,6 +23,15 @@ for r in sorted(clubs, key=lambda r: (lkey(r)[0], lkey(r)[1])):
 top = [k for k in leagues if leagues[k][0]['stufe'] == '0']
 top.sort(key=lambda k: (ORDER.index(k) if k in ORDER else 3, k))
 rest = [k for k in leagues if k not in top]
+_promo = json.load(open(os.path.join(os.path.dirname(R), 'promo_table.json')))
+for r in clubs:
+    k = r['liga']
+    if k in PRSTR or r['stufe'] == '0':
+        continue
+    pr = _promo.get('%s|%s|%s' % (r['stufe'], r['verband'], ''.join(c for c in r['gruppe'] if c.isdigit()) or '1'))
+    PRSTR[k] = ('%s up, %s down' % tuple(pr)) if pr else 'no group-specific value (parent rules apply)'
+PRSTR.update({'Super League': '12th down, 11th plays a barrage against the 2nd of the Challenge League (barrage not modelled)',
+              'Challenge League': '1 up (barrage not modelled), 1 down', 'Promotion League': '1 up, 2 down'})
 out = ['# Index: leagues, clubs and players', '',
        'Generated from `data/clubs.csv` and `data/players.csv`. `*` = reserve team (second/third team of a club, per build plan); '
        '`ID` = editor database ID (empty if the club was not visible in the scrape). Reputation = "Ansehen" (0-10000).', '',
@@ -24,11 +40,14 @@ for k in top + rest:
     out.append('- [%s](#%s) (%d)' % (k, k.lower().replace(' ', '-').replace('.', '').replace('ä', 'ä'), len(leagues[k])))
 out.append('')
 for k in top + rest:
-    out += ['## ' + k, '', '| Club | ID | Reputation | Players (name, pos, CA/PA) |', '|---|---|---|---|']
+    g0 = leagues[k][0]
+    out += ['## ' + k, '', '%s, %d teams. Promotion/relegation: %s' % (ASSOC.get(g0['verband'], g0['verband']), len(leagues[k]), PRSTR.get(k, 'n/a')), '',
+            '| Club | ID | Rep. | Stadium | Notes | Players (name, pos, CA/PA) |', '|---|---|---|---|---|---|']
     for r in sorted(leagues[k], key=lambda r: r['verein']):
         pl = '; '.join('%s %s (%s, %s/%s)' % (p['vorname'], p['nachname'], p['position'], p['ca'], p['pa'])
                        for p in by_club.get(r['id'], [])) if r['id'] else ''
-        out.append('| %s%s | %s | %s | %s |' % (r['verein'], ' *' if r['reserve'] else '', r['id'], r['ansehen'], pl))
+        note = ('reserve team of ' + r['parent']) if r['reserve'] and r['parent'] else ('reserve team' if r['reserve'] else ('new club' if r['neu'] else ''))
+        out.append('| %s | %s | %s | %s | %s | %s |' % (r['verein'], r['id'], r['ansehen'], r['stadion'], note, pl))
     out.append('')
 open(R + '/INDEX.md', 'w', encoding='utf-8').write('\n'.join(out))
 
