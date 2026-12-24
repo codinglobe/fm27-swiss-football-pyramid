@@ -118,7 +118,8 @@ SFV active leagues and cups 2026/27 and SFV *Modalitäten* (promotion/relegation
 
 ## Versions
 
-- **1.0.2** (current) – regional boundaries (north/south/east/west) set on all 181 league groups, so teams stay in their own association after the season rollover (issue #1). Cups unchanged (issue #2).
+- **1.0.3** (current) – regional boundaries now tight per league group (instead of per association); after a simulated season rollover 83 instead of 117 of ~2050 team slots end up in a foreign association's group, and e.g. AFF 3. Liga Gruppe 1 no longer receives Biberist/Neftenbach/Chavannes. Reserve teams and border clubs can still be redistributed to neighbouring associations (issue #1 stays open). Cups unchanged (issue #2).
+- **1.0.2** – regional boundaries (north/south/east/west) set on all 181 league groups, so teams stay in their own association after the season rollover (issue #1). Cups unchanged (issue #2).
 - **1.0.1** – removed a duplicate player (Yannick Mannhart, FC Romanshorn) and a duplicate club in 5. Liga IFV Gruppe 1.
 - **1.0** – first release.
 
