@@ -32,6 +32,6 @@ Latest version: https://github.com/codinglobe/fm27-swiss-football-pyramid/releas
 
 **Tags:** switzerland, swiss, super league, challenge league, promotion league, lower leagues, regional leagues, editor data, database
 
-**Files:** SFV_Schweiz_2026-27_v1.0.3.fmf (from the latest GitHub release; same file as SFV_Schweiz_2026-27.fmf in the repository)
+**Files:** SFV_Schweiz_2026-27_v1.0.4.fmf (from the latest GitHub release; same file as SFV_Schweiz_2026-27.fmf in the repository)
 
 **Screenshots / cover image:** optional (1200x630); none created yet.
